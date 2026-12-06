@@ -3,7 +3,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ps_books/helpers/book_processor.dart';
+import 'package:ps_books/features/library/services/book_processor.dart';
 
 void main() {
   group('DataHandler', () {

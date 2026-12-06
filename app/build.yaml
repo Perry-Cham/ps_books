@@ -5,5 +5,5 @@ targets:
         options:
           databases:
             # Required: A name for the database and its path
-            my_database: lib/dbs/database.dart
+            ps_books: lib/core/database/database.dart
 

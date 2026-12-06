@@ -5,11 +5,10 @@
 list(APPEND FLUTTER_PLUGIN_LIST
   audioplayers_linux
   charset_converter
-  desktop_webview_window
+  flutter_inappwebview_linux
   flutter_secure_storage_linux
   pdf_renderer_bridge
   url_launcher_linux
-  webview_all_linux
   window_to_front
 )
 

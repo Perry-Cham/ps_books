@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'dart:io';
 
-import 'package:ps_books/state/reader_state.dart';
+import 'package:ps_books/features/reader/state/reader_state.dart';
 
 //This ile determines the layout for the whole page it defines naviagtion rails and an expanded component where the rest of the widget lives
 
@@ -21,6 +21,7 @@ class LayoutState extends State<Layout> {
     '/',
     '/bookshelf',
     '/goals',
+    '/notes',
     '/download',
     '/settings',
   ];
@@ -69,6 +70,11 @@ class LayoutState extends State<Layout> {
                 NavigationRailDestination(
                   icon: Icon(Icons.flag_outlined),
                   selectedIcon: Icon(Icons.flag),
+                  label: Text('Study'),
+                ),
+                NavigationRailDestination(
+                  icon: Icon(Icons.note_outlined),
+                  selectedIcon: Icon(Icons.note),
                   label: Text('Study'),
                 ),
                 NavigationRailDestination(

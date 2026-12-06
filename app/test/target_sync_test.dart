@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ps_books/models/target.dart';
+import 'package:ps_books/features/study/models/target.dart';
 
 void main() {
   group('TargetSyncModel serialization', () {

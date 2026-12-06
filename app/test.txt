@@ -1,0 +1,2023 @@
+.:
+total 60
+drwxr-xr-x 1 perry perry   366 Nov  7 15:32 .
+drwxr-xr-x 1 perry perry   192 Sep 30 23:57 ..
+-rwxr-xr-x 1 perry perry  1505 Sep 30 23:58 analysis_options.yaml
+drwxr-xr-x 1 perry perry   174 Sep 30 23:58 android
+drwxr-xr-x 1 perry perry    78 Sep 30 10:58 assets
+drwxr-xr-x 1 perry perry   436 Oct 31 16:39 build
+-rwxr-xr-x 1 perry perry   199 Sep 30 10:58 build.yaml
+drwxr-xr-x 1 perry perry    32 Sep 30 23:59 .dart_tool
+-rwxr-xr-x 1 perry perry   184 Sep 30 10:58 devtools_options.yaml
+-rw-r--r-- 1 perry perry 23570 Sep 30 23:58 .flutter-plugins-dependencies
+-rwxr-xr-x 1 perry perry   599 Sep 30 10:58 .gitignore
+drwxr-xr-x 1 perry perry   158 Sep 30 10:58 lib
+drwxr-xr-x 1 perry perry    74 Sep 30 10:58 linux
+-rwxr-xr-x 1 perry perry  1706 Sep 30 10:58 .metadata
+-rwxr-xr-x 1 perry perry  5713 Sep 30 10:58 pubspec.yaml
+-rwxr-xr-x 1 perry perry  1411 Sep 30 10:58 README.md
+drwxr-xr-x 1 perry perry   248 Sep 30 10:58 test
+-rw-r--r-- 1 perry perry     0 Nov  7 15:32 test.txt
+-rwxr-xr-x 1 perry perry   883 Sep 30 10:58 TODO.md
+drwxr-xr-x 1 perry perry    74 Sep 30 10:58 windows
+
+./android:
+total 20
+drwxr-xr-x 1 perry perry 174 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry 366 Nov  7 15:32 ..
+drwxr-xr-x 1 perry perry  38 Sep 30 10:58 app
+-rwxr-xr-x 1 perry perry 537 Sep 30 10:58 build.gradle.kts
+-rwxr-xr-x 1 perry perry 253 Sep 30 10:58 .gitignore
+drwxr-xr-x 1 perry perry  14 Sep 30 10:58 gradle
+-rwxr-xr-x 1 perry perry 320 Sep 30 10:58 gradle.properties
+-rw-r--r-- 1 perry perry  74 Oct 11 16:06 local.properties
+-rwxr-xr-x 1 perry perry 772 Sep 30 10:58 settings.gradle.kts
+
+./android/app:
+total 4
+drwxr-xr-x 1 perry perry   38 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  174 Sep 30 23:58 ..
+-rwxr-xr-x 1 perry perry 1563 Sep 30 10:58 build.gradle.kts
+drwxr-xr-x 1 perry perry   32 Sep 30 10:58 src
+
+./android/app/src:
+total 0
+drwxr-xr-x 1 perry perry 32 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 38 Sep 30 10:58 ..
+drwxr-xr-x 1 perry perry 38 Sep 30 10:58 debug
+drwxr-xr-x 1 perry perry 64 Sep 30 23:58 main
+drwxr-xr-x 1 perry perry 38 Sep 30 10:58 profile
+
+./android/app/src/debug:
+total 4
+drwxr-xr-x 1 perry perry  38 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  32 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 378 Sep 30 10:58 AndroidManifest.xml
+
+./android/app/src/main:
+total 4
+drwxr-xr-x 1 perry perry   64 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry   32 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 3903 Sep 30 10:58 AndroidManifest.xml
+drwxr-xr-x 1 perry perry    4 Sep 30 23:58 java
+drwxr-xr-x 1 perry perry    6 Sep 30 10:58 kotlin
+drwxr-xr-x 1 perry perry  198 Sep 30 10:58 res
+
+./android/app/src/main/java:
+total 0
+drwxr-xr-x 1 perry perry  4 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry 64 Sep 30 23:58 ..
+drwxr-xr-x 1 perry perry 14 Sep 30 23:58 io
+
+./android/app/src/main/java/io:
+total 0
+drwxr-xr-x 1 perry perry 14 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry  4 Sep 30 23:58 ..
+drwxr-xr-x 1 perry perry 14 Sep 30 23:58 flutter
+
+./android/app/src/main/java/io/flutter:
+total 0
+drwxr-xr-x 1 perry perry 14 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry 14 Sep 30 23:58 ..
+drwxr-xr-x 1 perry perry 60 Sep 30 23:58 plugins
+
+./android/app/src/main/java/io/flutter/plugins:
+total 8
+drwxr-xr-x 1 perry perry   60 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry   14 Sep 30 23:58 ..
+-rw-r--r-- 1 perry perry 5725 Sep 30 23:58 GeneratedPluginRegistrant.java
+
+./android/app/src/main/kotlin:
+total 0
+drwxr-xr-x 1 perry perry  6 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 64 Sep 30 23:58 ..
+drwxr-xr-x 1 perry perry 14 Sep 30 10:58 com
+
+./android/app/src/main/kotlin/com:
+total 0
+drwxr-xr-x 1 perry perry 14 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  6 Sep 30 10:58 ..
+drwxr-xr-x 1 perry perry 16 Sep 30 10:58 example
+
+./android/app/src/main/kotlin/com/example:
+total 0
+drwxr-xr-x 1 perry perry 16 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 14 Sep 30 10:58 ..
+drwxr-xr-x 1 perry perry 30 Sep 30 10:58 ps_books
+
+./android/app/src/main/kotlin/com/example/ps_books:
+total 4
+drwxr-xr-x 1 perry perry  30 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  16 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 122 Sep 30 10:58 MainActivity.kt
+
+./android/app/src/main/res:
+total 0
+drwxr-xr-x 1 perry perry 198 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  64 Sep 30 23:58 ..
+drwxr-xr-x 1 perry perry  42 Sep 30 10:58 drawable
+drwxr-xr-x 1 perry perry  42 Sep 30 10:58 drawable-v21
+drwxr-xr-x 1 perry perry  30 Sep 30 10:58 mipmap-hdpi
+drwxr-xr-x 1 perry perry  30 Sep 30 10:58 mipmap-mdpi
+drwxr-xr-x 1 perry perry  30 Sep 30 10:58 mipmap-xhdpi
+drwxr-xr-x 1 perry perry  30 Sep 30 10:58 mipmap-xxhdpi
+drwxr-xr-x 1 perry perry  30 Sep 30 10:58 mipmap-xxxhdpi
+drwxr-xr-x 1 perry perry  20 Sep 30 10:58 values
+drwxr-xr-x 1 perry perry  20 Sep 30 10:58 values-night
+
+./android/app/src/main/res/drawable:
+total 4
+drwxr-xr-x 1 perry perry  42 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 434 Sep 30 10:58 launch_background.xml
+
+./android/app/src/main/res/drawable-v21:
+total 4
+drwxr-xr-x 1 perry perry  42 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 438 Sep 30 10:58 launch_background.xml
+
+./android/app/src/main/res/mipmap-hdpi:
+total 4
+drwxr-xr-x 1 perry perry   30 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 4022 Sep 30 10:58 ic_launcher.png
+
+./android/app/src/main/res/mipmap-mdpi:
+total 4
+drwxr-xr-x 1 perry perry   30 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 2536 Sep 30 10:58 ic_launcher.png
+
+./android/app/src/main/res/mipmap-xhdpi:
+total 8
+drwxr-xr-x 1 perry perry   30 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 6034 Sep 30 10:58 ic_launcher.png
+
+./android/app/src/main/res/mipmap-xxhdpi:
+total 12
+drwxr-xr-x 1 perry perry    30 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 11277 Sep 30 10:58 ic_launcher.png
+
+./android/app/src/main/res/mipmap-xxxhdpi:
+total 20
+drwxr-xr-x 1 perry perry    30 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 17818 Sep 30 10:58 ic_launcher.png
+
+./android/app/src/main/res/values:
+total 4
+drwxr-xr-x 1 perry perry  20 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 996 Sep 30 10:58 styles.xml
+
+./android/app/src/main/res/values-night:
+total 4
+drwxr-xr-x 1 perry perry  20 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 198 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 995 Sep 30 10:58 styles.xml
+
+./android/app/src/profile:
+total 4
+drwxr-xr-x 1 perry perry  38 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  32 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 378 Sep 30 10:58 AndroidManifest.xml
+
+./android/gradle:
+total 0
+drwxr-xr-x 1 perry perry  14 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 174 Sep 30 23:58 ..
+drwxr-xr-x 1 perry perry  50 Sep 30 10:58 wrapper
+
+./android/gradle/wrapper:
+total 4
+drwxr-xr-x 1 perry perry  50 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  14 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 201 Sep 30 10:58 gradle-wrapper.properties
+
+./assets:
+total 196
+drwxr-xr-x 1 perry perry     78 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry    366 Nov  7 15:32 ..
+drwxr-xr-x 1 perry perry     96 Sep 30 10:58 docx
+drwxr-xr-x 1 perry perry    714 Sep 30 10:58 foliate
+drwxr-xr-x 1 perry perry     16 Sep 30 10:58 icon
+-rwxr-xr-x 1 perry perry 200141 Sep 30 10:58 no_book.jpg
+drwxr-xr-x 1 perry perry    112 Sep 30 10:58 pptx
+drwxr-xr-x 1 perry perry     28 Sep 30 10:58 sounds
+drwxr-xr-x 1 perry perry     18 Sep 30 10:58 web
+
+./assets/docx:
+total 208
+drwxr-xr-x 1 perry perry     96 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry     78 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 198873 Sep 30 10:58 docx-preview.min.js
+-rwxr-xr-x 1 perry perry    552 Sep 30 10:58 index.html
+-rwxr-xr-x 1 perry perry   1101 Sep 30 10:58 script.js
+-rwxr-xr-x 1 perry perry   1081 Sep 30 10:58 styles.css
+
+./assets/foliate:
+total 984
+drwxr-xr-x 1 perry perry    714 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry     78 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry   1811 Sep 30 10:58 comic-book.js
+-rwxr-xr-x 1 perry perry   7898 Sep 30 10:58 dict.js
+-rwxr-xr-x 1 perry perry  13233 Sep 30 10:58 epubcfi.js
+-rwxr-xr-x 1 perry perry  43685 Sep 30 10:58 epub.js
+-rwxr-xr-x 1 perry perry    789 Sep 30 10:58 eslint.config.js
+-rwxr-xr-x 1 perry perry  12273 Sep 30 10:58 fb2.js
+-rwxr-xr-x 1 perry perry  12008 Sep 30 10:58 fixed-layout.js
+-rwxr-xr-x 1 perry perry 559134 Sep 30 10:58 foliate.bundle.js
+-rwxr-xr-x 1 perry perry   4161 Sep 30 10:58 footnotes.js
+drwxr-xr-x 1 perry perry     40 Sep 30 10:58 .github
+-rwxr-xr-x 1 perry perry   1070 Sep 30 10:58 LICENSE
+-rwxr-xr-x 1 perry perry   7212 Sep 30 10:58 mobi.html
+-rwxr-xr-x 1 perry perry  48573 Sep 30 10:58 mobi.js
+-rwxr-xr-x 1 perry perry  10672 Sep 30 10:58 opds.js
+-rwxr-xr-x 1 perry perry   7051 Sep 30 10:58 overlayer.js
+-rwxr-xr-x 1 perry perry    986 Sep 30 10:58 package.json
+-rwxr-xr-x 1 perry perry  40859 Sep 30 10:58 package-lock.json
+-rwxr-xr-x 1 perry perry  44222 Sep 30 10:58 paginator.js
+-rwxr-xr-x 1 perry perry   7089 Sep 30 10:58 pdf.js
+-rwxr-xr-x 1 perry perry  23424 Sep 30 10:58 pnpm-lock.yaml
+-rwxr-xr-x 1 perry perry   4255 Sep 30 10:58 progress.js
+-rwxr-xr-x 1 perry perry   3127 Sep 30 10:58 quote-image.js
+-rwxr-xr-x 1 perry perry   7671 Sep 30 10:58 reader.html
+-rwxr-xr-x 1 perry perry   8884 Sep 30 10:58 reader.js
+-rwxr-xr-x 1 perry perry  22828 Sep 30 10:58 README.md
+drwxr-xr-x 1 perry perry     30 Sep 30 10:58 rollup
+-rwxr-xr-x 1 perry perry   1082 Sep 30 10:58 rollup.config.js
+-rwxr-xr-x 1 perry perry  12493 Sep 30 10:58 script.js
+-rwxr-xr-x 1 perry perry   5651 Sep 30 10:58 search.js
+-rwxr-xr-x 1 perry perry   1531 Sep 30 10:58 text-walker.js
+-rwxr-xr-x 1 perry perry   9568 Sep 30 10:58 tts.js
+drwxr-xr-x 1 perry perry     28 Sep 30 10:58 ui
+-rwxr-xr-x 1 perry perry   2010 Sep 30 10:58 uri-template.js
+drwxr-xr-x 1 perry perry     40 Sep 30 10:58 vendor
+-rwxr-xr-x 1 perry perry  22850 Sep 30 10:58 view.js
+
+./assets/foliate/.github:
+total 4
+drwxr-xr-x 1 perry perry  40 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 714 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  30 Sep 30 10:58 FUNDING.yml
+drwxr-xr-x 1 perry perry  20 Sep 30 10:58 workflows
+
+./assets/foliate/.github/workflows:
+total 4
+drwxr-xr-x 1 perry perry   20 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1486 Sep 30 10:58 eslint.yml
+
+./assets/foliate/rollup:
+total 8
+drwxr-xr-x 1 perry perry  30 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 714 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  36 Sep 30 10:58 fflate.js
+-rwxr-xr-x 1 perry perry 122 Sep 30 10:58 zip.js
+
+./assets/foliate/ui:
+total 12
+drwxr-xr-x 1 perry perry   28 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  714 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1518 Sep 30 10:58 menu.js
+-rwxr-xr-x 1 perry perry 6085 Sep 30 10:58 tree.js
+
+./assets/foliate/vendor:
+total 40
+drwxr-xr-x 1 perry perry    40 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   714 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  3857 Sep 30 10:58 fflate.js
+drwxr-xr-x 1 perry perry   238 Sep 30 10:58 pdfjs
+-rwxr-xr-x 1 perry perry 36512 Sep 30 10:58 zip.js
+
+./assets/foliate/vendor/pdfjs:
+total 10468
+drwxr-xr-x 1 perry perry     238 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry      40 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry    9986 Sep 30 10:58 annotation_layer_builder.css
+drwxr-xr-x 1 perry perry    5690 Sep 30 10:58 cmaps
+-rwxr-xr-x 1 perry perry  817035 Sep 30 10:58 pdf.mjs
+-rwxr-xr-x 1 perry perry 2199844 Sep 30 10:58 pdf.mjs.map
+-rwxr-xr-x 1 perry perry 2161149 Sep 30 10:58 pdf.worker.mjs
+-rwxr-xr-x 1 perry perry 5515141 Sep 30 10:58 pdf.worker.mjs.map
+drwxr-xr-x 1 perry perry     636 Sep 30 10:58 standard_fonts
+-rwxr-xr-x 1 perry perry    3668 Sep 30 10:58 text_layer_builder.css
+
+./assets/foliate/vendor/pdfjs/cmaps:
+total 1656
+drwxr-xr-x 1 perry perry  5690 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   238 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  2404 Sep 30 10:58 78-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   173 Sep 30 10:58 78-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry  2379 Sep 30 10:58 78-H.bcmap
+-rwxr-xr-x 1 perry perry  2651 Sep 30 10:58 78ms-RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   290 Sep 30 10:58 78ms-RKSJ-V.bcmap
+-rwxr-xr-x 1 perry perry  2398 Sep 30 10:58 78-RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   173 Sep 30 10:58 78-RKSJ-V.bcmap
+-rwxr-xr-x 1 perry perry   169 Sep 30 10:58 78-V.bcmap
+-rwxr-xr-x 1 perry perry   905 Sep 30 10:58 83pv-RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   715 Sep 30 10:58 90msp-RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   291 Sep 30 10:58 90msp-RKSJ-V.bcmap
+-rwxr-xr-x 1 perry perry   721 Sep 30 10:58 90ms-RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   290 Sep 30 10:58 90ms-RKSJ-V.bcmap
+-rwxr-xr-x 1 perry perry   982 Sep 30 10:58 90pv-RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   260 Sep 30 10:58 90pv-RKSJ-V.bcmap
+-rwxr-xr-x 1 perry perry  2419 Sep 30 10:58 Add-H.bcmap
+-rwxr-xr-x 1 perry perry  2413 Sep 30 10:58 Add-RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   287 Sep 30 10:58 Add-RKSJ-V.bcmap
+-rwxr-xr-x 1 perry perry   282 Sep 30 10:58 Add-V.bcmap
+-rwxr-xr-x 1 perry perry   317 Sep 30 10:58 Adobe-CNS1-0.bcmap
+-rwxr-xr-x 1 perry perry   371 Sep 30 10:58 Adobe-CNS1-1.bcmap
+-rwxr-xr-x 1 perry perry   376 Sep 30 10:58 Adobe-CNS1-2.bcmap
+-rwxr-xr-x 1 perry perry   401 Sep 30 10:58 Adobe-CNS1-3.bcmap
+-rwxr-xr-x 1 perry perry   405 Sep 30 10:58 Adobe-CNS1-4.bcmap
+-rwxr-xr-x 1 perry perry   406 Sep 30 10:58 Adobe-CNS1-5.bcmap
+-rwxr-xr-x 1 perry perry   406 Sep 30 10:58 Adobe-CNS1-6.bcmap
+-rwxr-xr-x 1 perry perry 41193 Sep 30 10:58 Adobe-CNS1-UCS2.bcmap
+-rwxr-xr-x 1 perry perry   217 Sep 30 10:58 Adobe-GB1-0.bcmap
+-rwxr-xr-x 1 perry perry   250 Sep 30 10:58 Adobe-GB1-1.bcmap
+-rwxr-xr-x 1 perry perry   465 Sep 30 10:58 Adobe-GB1-2.bcmap
+-rwxr-xr-x 1 perry perry   470 Sep 30 10:58 Adobe-GB1-3.bcmap
+-rwxr-xr-x 1 perry perry   601 Sep 30 10:58 Adobe-GB1-4.bcmap
+-rwxr-xr-x 1 perry perry   625 Sep 30 10:58 Adobe-GB1-5.bcmap
+-rwxr-xr-x 1 perry perry 33974 Sep 30 10:58 Adobe-GB1-UCS2.bcmap
+-rwxr-xr-x 1 perry perry   225 Sep 30 10:58 Adobe-Japan1-0.bcmap
+-rwxr-xr-x 1 perry perry   226 Sep 30 10:58 Adobe-Japan1-1.bcmap
+-rwxr-xr-x 1 perry perry   233 Sep 30 10:58 Adobe-Japan1-2.bcmap
+-rwxr-xr-x 1 perry perry   242 Sep 30 10:58 Adobe-Japan1-3.bcmap
+-rwxr-xr-x 1 perry perry   337 Sep 30 10:58 Adobe-Japan1-4.bcmap
+-rwxr-xr-x 1 perry perry   430 Sep 30 10:58 Adobe-Japan1-5.bcmap
+-rwxr-xr-x 1 perry perry   485 Sep 30 10:58 Adobe-Japan1-6.bcmap
+-rwxr-xr-x 1 perry perry 40951 Sep 30 10:58 Adobe-Japan1-UCS2.bcmap
+-rwxr-xr-x 1 perry perry   241 Sep 30 10:58 Adobe-Korea1-0.bcmap
+-rwxr-xr-x 1 perry perry   386 Sep 30 10:58 Adobe-Korea1-1.bcmap
+-rwxr-xr-x 1 perry perry   391 Sep 30 10:58 Adobe-Korea1-2.bcmap
+-rwxr-xr-x 1 perry perry 23293 Sep 30 10:58 Adobe-Korea1-UCS2.bcmap
+-rwxr-xr-x 1 perry perry  1086 Sep 30 10:58 B5-H.bcmap
+-rwxr-xr-x 1 perry perry  1099 Sep 30 10:58 B5pc-H.bcmap
+-rwxr-xr-x 1 perry perry   144 Sep 30 10:58 B5pc-V.bcmap
+-rwxr-xr-x 1 perry perry   142 Sep 30 10:58 B5-V.bcmap
+-rwxr-xr-x 1 perry perry   706 Sep 30 10:58 CNS1-H.bcmap
+-rwxr-xr-x 1 perry perry   143 Sep 30 10:58 CNS1-V.bcmap
+-rwxr-xr-x 1 perry perry   504 Sep 30 10:58 CNS2-H.bcmap
+-rwxr-xr-x 1 perry perry    93 Sep 30 10:58 CNS2-V.bcmap
+-rwxr-xr-x 1 perry perry  1780 Sep 30 10:58 CNS-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry  1920 Sep 30 10:58 CNS-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry  1125 Sep 30 10:58 ETen-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   158 Sep 30 10:58 ETen-B5-V.bcmap
+-rwxr-xr-x 1 perry perry   101 Sep 30 10:58 ETenms-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   172 Sep 30 10:58 ETenms-B5-V.bcmap
+-rwxr-xr-x 1 perry perry  4426 Sep 30 10:58 ETHK-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   158 Sep 30 10:58 ETHK-B5-V.bcmap
+-rwxr-xr-x 1 perry perry   578 Sep 30 10:58 EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   170 Sep 30 10:58 EUC-V.bcmap
+-rwxr-xr-x 1 perry perry  2536 Sep 30 10:58 Ext-H.bcmap
+-rwxr-xr-x 1 perry perry  2542 Sep 30 10:58 Ext-RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   218 Sep 30 10:58 Ext-RKSJ-V.bcmap
+-rwxr-xr-x 1 perry perry   215 Sep 30 10:58 Ext-V.bcmap
+-rwxr-xr-x 1 perry perry   549 Sep 30 10:58 GB-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   179 Sep 30 10:58 GB-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry   528 Sep 30 10:58 GB-H.bcmap
+-rwxr-xr-x 1 perry perry 19662 Sep 30 10:58 GBK2K-H.bcmap
+-rwxr-xr-x 1 perry perry   219 Sep 30 10:58 GBK2K-V.bcmap
+-rwxr-xr-x 1 perry perry 14692 Sep 30 10:58 GBK-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   180 Sep 30 10:58 GBK-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry 14686 Sep 30 10:58 GBKp-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   181 Sep 30 10:58 GBKp-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry   557 Sep 30 10:58 GBpc-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   181 Sep 30 10:58 GBpc-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry  7290 Sep 30 10:58 GBT-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   180 Sep 30 10:58 GBT-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry  7269 Sep 30 10:58 GBT-H.bcmap
+-rwxr-xr-x 1 perry perry  7298 Sep 30 10:58 GBTpc-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   182 Sep 30 10:58 GBTpc-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry   176 Sep 30 10:58 GBT-V.bcmap
+-rwxr-xr-x 1 perry perry   175 Sep 30 10:58 GB-V.bcmap
+-rwxr-xr-x 1 perry perry   132 Sep 30 10:58 Hankaku.bcmap
+-rwxr-xr-x 1 perry perry   553 Sep 30 10:58 H.bcmap
+-rwxr-xr-x 1 perry perry   124 Sep 30 10:58 Hiragana.bcmap
+-rwxr-xr-x 1 perry perry  2654 Sep 30 10:58 HKdla-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   148 Sep 30 10:58 HKdla-B5-V.bcmap
+-rwxr-xr-x 1 perry perry  2414 Sep 30 10:58 HKdlb-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   148 Sep 30 10:58 HKdlb-B5-V.bcmap
+-rwxr-xr-x 1 perry perry  2292 Sep 30 10:58 HKgccs-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   149 Sep 30 10:58 HKgccs-B5-V.bcmap
+-rwxr-xr-x 1 perry perry  1772 Sep 30 10:58 HKm314-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   149 Sep 30 10:58 HKm314-B5-V.bcmap
+-rwxr-xr-x 1 perry perry  2171 Sep 30 10:58 HKm471-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   149 Sep 30 10:58 HKm471-B5-V.bcmap
+-rwxr-xr-x 1 perry perry  4437 Sep 30 10:58 HKscs-B5-H.bcmap
+-rwxr-xr-x 1 perry perry   159 Sep 30 10:58 HKscs-B5-V.bcmap
+-rwxr-xr-x 1 perry perry   100 Sep 30 10:58 Katakana.bcmap
+-rwxr-xr-x 1 perry perry  1848 Sep 30 10:58 KSC-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   164 Sep 30 10:58 KSC-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry  1831 Sep 30 10:58 KSC-H.bcmap
+-rwxr-xr-x 1 perry perry 16791 Sep 30 10:58 KSC-Johab-H.bcmap
+-rwxr-xr-x 1 perry perry   166 Sep 30 10:58 KSC-Johab-V.bcmap
+-rwxr-xr-x 1 perry perry  2787 Sep 30 10:58 KSCms-UHC-H.bcmap
+-rwxr-xr-x 1 perry perry  2789 Sep 30 10:58 KSCms-UHC-HW-H.bcmap
+-rwxr-xr-x 1 perry perry   169 Sep 30 10:58 KSCms-UHC-HW-V.bcmap
+-rwxr-xr-x 1 perry perry   166 Sep 30 10:58 KSCms-UHC-V.bcmap
+-rwxr-xr-x 1 perry perry  2024 Sep 30 10:58 KSCpc-EUC-H.bcmap
+-rwxr-xr-x 1 perry perry   166 Sep 30 10:58 KSCpc-EUC-V.bcmap
+-rwxr-xr-x 1 perry perry   160 Sep 30 10:58 KSC-V.bcmap
+-rwxr-xr-x 1 perry perry  2080 Sep 30 10:58 LICENSE
+-rwxr-xr-x 1 perry perry  2765 Sep 30 10:58 NWP-H.bcmap
+-rwxr-xr-x 1 perry perry   252 Sep 30 10:58 NWP-V.bcmap
+-rwxr-xr-x 1 perry perry   534 Sep 30 10:58 RKSJ-H.bcmap
+-rwxr-xr-x 1 perry perry   170 Sep 30 10:58 RKSJ-V.bcmap
+-rwxr-xr-x 1 perry perry    96 Sep 30 10:58 Roman.bcmap
+-rwxr-xr-x 1 perry perry 48280 Sep 30 10:58 UniCNS-UCS2-H.bcmap
+-rwxr-xr-x 1 perry perry   156 Sep 30 10:58 UniCNS-UCS2-V.bcmap
+-rwxr-xr-x 1 perry perry 50419 Sep 30 10:58 UniCNS-UTF16-H.bcmap
+-rwxr-xr-x 1 perry perry   156 Sep 30 10:58 UniCNS-UTF16-V.bcmap
+-rwxr-xr-x 1 perry perry 52679 Sep 30 10:58 UniCNS-UTF32-H.bcmap
+-rwxr-xr-x 1 perry perry   160 Sep 30 10:58 UniCNS-UTF32-V.bcmap
+-rwxr-xr-x 1 perry perry 53629 Sep 30 10:58 UniCNS-UTF8-H.bcmap
+-rwxr-xr-x 1 perry perry   157 Sep 30 10:58 UniCNS-UTF8-V.bcmap
+-rwxr-xr-x 1 perry perry 43366 Sep 30 10:58 UniGB-UCS2-H.bcmap
+-rwxr-xr-x 1 perry perry   193 Sep 30 10:58 UniGB-UCS2-V.bcmap
+-rwxr-xr-x 1 perry perry 44086 Sep 30 10:58 UniGB-UTF16-H.bcmap
+-rwxr-xr-x 1 perry perry   178 Sep 30 10:58 UniGB-UTF16-V.bcmap
+-rwxr-xr-x 1 perry perry 45738 Sep 30 10:58 UniGB-UTF32-H.bcmap
+-rwxr-xr-x 1 perry perry   182 Sep 30 10:58 UniGB-UTF32-V.bcmap
+-rwxr-xr-x 1 perry perry 46837 Sep 30 10:58 UniGB-UTF8-H.bcmap
+-rwxr-xr-x 1 perry perry   181 Sep 30 10:58 UniGB-UTF8-V.bcmap
+-rwxr-xr-x 1 perry perry 39534 Sep 30 10:58 UniJIS2004-UTF16-H.bcmap
+-rwxr-xr-x 1 perry perry   647 Sep 30 10:58 UniJIS2004-UTF16-V.bcmap
+-rwxr-xr-x 1 perry perry 40630 Sep 30 10:58 UniJIS2004-UTF32-H.bcmap
+-rwxr-xr-x 1 perry perry   681 Sep 30 10:58 UniJIS2004-UTF32-V.bcmap
+-rwxr-xr-x 1 perry perry 41779 Sep 30 10:58 UniJIS2004-UTF8-H.bcmap
+-rwxr-xr-x 1 perry perry   682 Sep 30 10:58 UniJIS2004-UTF8-V.bcmap
+-rwxr-xr-x 1 perry perry   705 Sep 30 10:58 UniJISPro-UCS2-HW-V.bcmap
+-rwxr-xr-x 1 perry perry   689 Sep 30 10:58 UniJISPro-UCS2-V.bcmap
+-rwxr-xr-x 1 perry perry   726 Sep 30 10:58 UniJISPro-UTF8-V.bcmap
+-rwxr-xr-x 1 perry perry 25439 Sep 30 10:58 UniJIS-UCS2-H.bcmap
+-rwxr-xr-x 1 perry perry   119 Sep 30 10:58 UniJIS-UCS2-HW-H.bcmap
+-rwxr-xr-x 1 perry perry   680 Sep 30 10:58 UniJIS-UCS2-HW-V.bcmap
+-rwxr-xr-x 1 perry perry   664 Sep 30 10:58 UniJIS-UCS2-V.bcmap
+-rwxr-xr-x 1 perry perry 39443 Sep 30 10:58 UniJIS-UTF16-H.bcmap
+-rwxr-xr-x 1 perry perry   643 Sep 30 10:58 UniJIS-UTF16-V.bcmap
+-rwxr-xr-x 1 perry perry 40539 Sep 30 10:58 UniJIS-UTF32-H.bcmap
+-rwxr-xr-x 1 perry perry   677 Sep 30 10:58 UniJIS-UTF32-V.bcmap
+-rwxr-xr-x 1 perry perry 41695 Sep 30 10:58 UniJIS-UTF8-H.bcmap
+-rwxr-xr-x 1 perry perry   678 Sep 30 10:58 UniJIS-UTF8-V.bcmap
+-rwxr-xr-x 1 perry perry 40608 Sep 30 10:58 UniJISX02132004-UTF32-H.bcmap
+-rwxr-xr-x 1 perry perry   688 Sep 30 10:58 UniJISX02132004-UTF32-V.bcmap
+-rwxr-xr-x 1 perry perry 40517 Sep 30 10:58 UniJISX0213-UTF32-H.bcmap
+-rwxr-xr-x 1 perry perry   684 Sep 30 10:58 UniJISX0213-UTF32-V.bcmap
+-rwxr-xr-x 1 perry perry 25783 Sep 30 10:58 UniKS-UCS2-H.bcmap
+-rwxr-xr-x 1 perry perry   178 Sep 30 10:58 UniKS-UCS2-V.bcmap
+-rwxr-xr-x 1 perry perry 26327 Sep 30 10:58 UniKS-UTF16-H.bcmap
+-rwxr-xr-x 1 perry perry   164 Sep 30 10:58 UniKS-UTF16-V.bcmap
+-rwxr-xr-x 1 perry perry 26451 Sep 30 10:58 UniKS-UTF32-H.bcmap
+-rwxr-xr-x 1 perry perry   168 Sep 30 10:58 UniKS-UTF32-V.bcmap
+-rwxr-xr-x 1 perry perry 27790 Sep 30 10:58 UniKS-UTF8-H.bcmap
+-rwxr-xr-x 1 perry perry   169 Sep 30 10:58 UniKS-UTF8-V.bcmap
+-rwxr-xr-x 1 perry perry   166 Sep 30 10:58 V.bcmap
+-rwxr-xr-x 1 perry perry   179 Sep 30 10:58 WP-Symbol.bcmap
+
+./assets/foliate/vendor/pdfjs/standard_fonts:
+total 800
+drwxr-xr-x 1 perry perry    636 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry    238 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  29513 Sep 30 10:58 FoxitDingbats.pfb
+-rwxr-xr-x 1 perry perry  19151 Sep 30 10:58 FoxitFixedBoldItalic.pfb
+-rwxr-xr-x 1 perry perry  18055 Sep 30 10:58 FoxitFixedBold.pfb
+-rwxr-xr-x 1 perry perry  18746 Sep 30 10:58 FoxitFixedItalic.pfb
+-rwxr-xr-x 1 perry perry  17597 Sep 30 10:58 FoxitFixed.pfb
+-rwxr-xr-x 1 perry perry  20733 Sep 30 10:58 FoxitSerifBoldItalic.pfb
+-rwxr-xr-x 1 perry perry  19395 Sep 30 10:58 FoxitSerifBold.pfb
+-rwxr-xr-x 1 perry perry  21227 Sep 30 10:58 FoxitSerifItalic.pfb
+-rwxr-xr-x 1 perry perry  19469 Sep 30 10:58 FoxitSerif.pfb
+-rwxr-xr-x 1 perry perry  16729 Sep 30 10:58 FoxitSymbol.pfb
+-rwxr-xr-x 1 perry perry 135124 Sep 30 10:58 LiberationSans-BoldItalic.ttf
+-rwxr-xr-x 1 perry perry 137052 Sep 30 10:58 LiberationSans-Bold.ttf
+-rwxr-xr-x 1 perry perry 162036 Sep 30 10:58 LiberationSans-Italic.ttf
+-rwxr-xr-x 1 perry perry 139512 Sep 30 10:58 LiberationSans-Regular.ttf
+-rwxr-xr-x 1 perry perry   1553 Sep 30 10:58 LICENSE_FOXIT
+-rwxr-xr-x 1 perry perry   4414 Sep 30 10:58 LICENSE_LIBERATION
+
+./assets/icon:
+total 76
+drwxr-xr-x 1 perry perry    16 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry    78 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 76916 Sep 30 10:58 icon.png
+
+./assets/pptx:
+total 1128
+drwxr-xr-x 1 perry perry     112 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry      78 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1135319 Sep 30 10:58 aiden0z-pptx-renderer.es.js
+-rwxr-xr-x 1 perry perry    1702 Sep 30 10:58 index.html
+-rwxr-xr-x 1 perry perry    6037 Sep 30 10:58 script.js
+-rwxr-xr-x 1 perry perry    3352 Sep 30 10:58 styles.css
+
+./assets/sounds:
+total 432
+drwxr-xr-x 1 perry perry     28 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry     78 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 439718 Sep 30 10:58 bell-notif.wav
+
+./assets/web:
+total 1796
+drwxr-xr-x 1 perry perry      18 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry      78 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1836222 Sep 30 10:58 test.pptx
+
+./build:
+total 259164
+drwxr-xr-x 1 perry perry       436 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry       366 Nov  7 15:32 ..
+drwxr-xr-x 1 perry perry       142 Sep 30 23:59 4f3ed8ca51bb3bd9fc9a0a2eb86ce61c
+-rw-r--r-- 1 perry perry 132686232 Oct 12 20:03 58edeac6cf4240aff2768e2df035052b.cache.dill.track.dill
+drwxr-xr-x 1 perry perry       142 Oct 31 16:38 c69f40d52105d0c32f018ce06c6deb02
+-rw-r--r-- 1 perry perry 132686232 Oct 31 16:39 d0696d852dd2020891e703a70b763145.cache.dill.track.dill
+drwxr-xr-x 1 perry perry       242 Oct 12 20:02 flutter_assets
+-rw-r--r-- 1 perry perry        32 Oct 31 16:39 .last_build_id
+drwxr-xr-x 1 perry perry         6 Sep 30 23:59 linux
+drwxr-xr-x 1 perry perry        10 Oct 12 20:02 native_assets
+
+./build/4f3ed8ca51bb3bd9fc9a0a2eb86ce61c:
+total 12
+drwxr-xr-x 1 perry perry 142 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 436 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry  26 Sep 30 23:59 _composite.stamp
+-rw-r--r-- 1 perry perry 196 Oct 12 20:02 gen_dart_plugin_registrant.stamp
+-rw-r--r-- 1 perry perry  26 Oct 12 20:02 gen_localizations.stamp
+
+./build/c69f40d52105d0c32f018ce06c6deb02:
+total 12
+drwxr-xr-x 1 perry perry 142 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry 436 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry  26 Oct 31 16:38 _composite.stamp
+-rw-r--r-- 1 perry perry 196 Oct 31 16:38 gen_dart_plugin_registrant.stamp
+-rw-r--r-- 1 perry perry  26 Oct 31 16:38 gen_localizations.stamp
+
+./build/flutter_assets:
+total 129752
+drwxr-xr-x 1 perry perry       242 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry       436 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry      6759 Oct 31 16:39 AssetManifest.bin
+drwxr-xr-x 1 perry perry        64 Oct 12 20:02 assets
+-rw-r--r-- 1 perry perry      2975 Oct 31 16:39 FontManifest.json
+drwxr-xr-x 1 perry perry        50 Oct 12 20:02 fonts
+-rw-r--r-- 1 perry perry 132686232 Oct 31 16:39 kernel_blob.bin
+-rw-r--r-- 1 perry perry       245 Oct 31 16:39 NativeAssetsManifest.json
+-rw-r--r-- 1 perry perry    153692 Oct 31 16:39 NOTICES.Z
+drwxr-xr-x 1 perry perry       206 Oct 12 20:02 packages
+drwxr-xr-x 1 perry perry        70 Oct 31 16:39 shaders
+-rw-r--r-- 1 perry perry        86 Oct 31 16:39 version.json
+
+./build/flutter_assets/assets:
+total 196
+drwxr-xr-x 1 perry perry     64 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry    242 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry     96 Oct 12 20:02 docx
+drwxr-xr-x 1 perry perry    688 Oct 12 20:02 foliate
+-rwxr-xr-x 1 perry perry 200141 Oct 31 16:39 no_book.jpg
+drwxr-xr-x 1 perry perry    112 Oct 12 20:02 pptx
+drwxr-xr-x 1 perry perry     28 Oct 12 20:02 sounds
+
+./build/flutter_assets/assets/docx:
+total 208
+drwxr-xr-x 1 perry perry     96 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry     64 Oct 12 20:02 ..
+-rwxr-xr-x 1 perry perry 198873 Oct 31 16:39 docx-preview.min.js
+-rwxr-xr-x 1 perry perry    552 Oct 31 16:39 index.html
+-rwxr-xr-x 1 perry perry   1101 Oct 31 16:39 script.js
+-rwxr-xr-x 1 perry perry   1081 Oct 31 16:39 styles.css
+
+./build/flutter_assets/assets/foliate:
+total 984
+drwxr-xr-x 1 perry perry    688 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry     64 Oct 12 20:02 ..
+-rwxr-xr-x 1 perry perry   1811 Oct 31 16:39 comic-book.js
+-rwxr-xr-x 1 perry perry   7898 Oct 31 16:39 dict.js
+-rwxr-xr-x 1 perry perry  13233 Oct 31 16:39 epubcfi.js
+-rwxr-xr-x 1 perry perry  43685 Oct 31 16:39 epub.js
+-rwxr-xr-x 1 perry perry    789 Oct 31 16:39 eslint.config.js
+-rwxr-xr-x 1 perry perry  12273 Oct 31 16:39 fb2.js
+-rwxr-xr-x 1 perry perry  12008 Oct 31 16:39 fixed-layout.js
+-rwxr-xr-x 1 perry perry 559134 Oct 31 16:39 foliate.bundle.js
+-rwxr-xr-x 1 perry perry   4161 Oct 31 16:39 footnotes.js
+-rwxr-xr-x 1 perry perry   1070 Oct 31 16:39 LICENSE
+-rwxr-xr-x 1 perry perry   7212 Oct 31 16:39 mobi.html
+-rwxr-xr-x 1 perry perry  48573 Oct 31 16:39 mobi.js
+-rwxr-xr-x 1 perry perry  10672 Oct 31 16:39 opds.js
+-rwxr-xr-x 1 perry perry   7051 Oct 31 16:39 overlayer.js
+-rwxr-xr-x 1 perry perry    986 Oct 31 16:39 package.json
+-rwxr-xr-x 1 perry perry  40859 Oct 31 16:39 package-lock.json
+-rwxr-xr-x 1 perry perry  44222 Oct 31 16:39 paginator.js
+-rwxr-xr-x 1 perry perry   7089 Oct 31 16:39 pdf.js
+-rwxr-xr-x 1 perry perry  23424 Oct 31 16:39 pnpm-lock.yaml
+-rwxr-xr-x 1 perry perry   4255 Oct 31 16:39 progress.js
+-rwxr-xr-x 1 perry perry   3127 Oct 31 16:39 quote-image.js
+-rwxr-xr-x 1 perry perry   7671 Oct 31 16:39 reader.html
+-rwxr-xr-x 1 perry perry   8884 Oct 31 16:39 reader.js
+-rwxr-xr-x 1 perry perry  22828 Oct 31 16:39 README.md
+-rwxr-xr-x 1 perry perry   1082 Oct 31 16:39 rollup.config.js
+-rwxr-xr-x 1 perry perry  12493 Oct 31 16:39 script.js
+-rwxr-xr-x 1 perry perry   5651 Oct 31 16:39 search.js
+-rwxr-xr-x 1 perry perry   1531 Oct 31 16:39 text-walker.js
+-rwxr-xr-x 1 perry perry   9568 Oct 31 16:39 tts.js
+drwxr-xr-x 1 perry perry     28 Oct 12 20:02 ui
+-rwxr-xr-x 1 perry perry   2010 Oct 31 16:39 uri-template.js
+drwxr-xr-x 1 perry perry     30 Oct 12 20:02 vendor
+-rwxr-xr-x 1 perry perry  22850 Oct 31 16:39 view.js
+
+./build/flutter_assets/assets/foliate/ui:
+total 12
+drwxr-xr-x 1 perry perry   28 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry  688 Oct 12 20:02 ..
+-rwxr-xr-x 1 perry perry 1518 Oct 31 16:39 menu.js
+-rwxr-xr-x 1 perry perry 6085 Oct 31 16:39 tree.js
+
+./build/flutter_assets/assets/foliate/vendor:
+total 40
+drwxr-xr-x 1 perry perry    30 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry   688 Oct 12 20:02 ..
+-rwxr-xr-x 1 perry perry  3857 Oct 31 16:39 fflate.js
+-rwxr-xr-x 1 perry perry 36512 Oct 31 16:39 zip.js
+
+./build/flutter_assets/assets/pptx:
+total 1128
+drwxr-xr-x 1 perry perry     112 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry      64 Oct 12 20:02 ..
+-rwxr-xr-x 1 perry perry 1135319 Oct 31 16:39 aiden0z-pptx-renderer.es.js
+-rwxr-xr-x 1 perry perry    1702 Oct 31 16:39 index.html
+-rwxr-xr-x 1 perry perry    6037 Oct 31 16:39 script.js
+-rwxr-xr-x 1 perry perry    3352 Oct 31 16:39 styles.css
+
+./build/flutter_assets/assets/sounds:
+total 432
+drwxr-xr-x 1 perry perry     28 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry     64 Oct 12 20:02 ..
+-rwxr-xr-x 1 perry perry 439718 Oct 31 16:39 bell-notif.wav
+
+./build/flutter_assets/fonts:
+total 1608
+drwxr-xr-x 1 perry perry      50 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry     242 Oct 12 20:02 ..
+-rwxr-xr-x 1 perry perry 1645184 Oct 31 16:39 MaterialIcons-Regular.otf
+
+./build/flutter_assets/packages:
+total 0
+drwxr-xr-x 1 perry perry 206 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry 242 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry  12 Oct 12 20:02 cupertino_icons
+drwxr-xr-x 1 perry perry  12 Oct 12 20:02 flutter_charset_detector_web
+drwxr-xr-x 1 perry perry   6 Oct 12 20:02 flutter_local_notifications_web
+drwxr-xr-x 1 perry perry   6 Oct 12 20:02 flutter_math_fork
+drwxr-xr-x 1 perry perry   6 Oct 12 20:02 gpt_markdown
+
+./build/flutter_assets/packages/cupertino_icons:
+total 0
+drwxr-xr-x 1 perry perry  12 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry 206 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry  36 Oct 12 20:02 assets
+
+./build/flutter_assets/packages/cupertino_icons/assets:
+total 252
+drwxr-xr-x 1 perry perry     36 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry     12 Oct 12 20:02 ..
+-rw-r--r-- 1 perry perry 257628 Oct 31 16:39 CupertinoIcons.ttf
+
+./build/flutter_assets/packages/flutter_charset_detector_web:
+total 0
+drwxr-xr-x 1 perry perry  12 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry 206 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry   6 Oct 12 20:02 assets
+
+./build/flutter_assets/packages/flutter_charset_detector_web/assets:
+total 0
+drwxr-xr-x 1 perry perry  6 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry 12 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry 32 Oct 12 20:02 web
+
+./build/flutter_assets/packages/flutter_charset_detector_web/assets/web:
+total 332
+drwxr-xr-x 1 perry perry     32 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry      6 Oct 12 20:02 ..
+-rw-r--r-- 1 perry perry 339263 Oct 31 16:39 jschardet.min.js
+
+./build/flutter_assets/packages/flutter_local_notifications_web:
+total 0
+drwxr-xr-x 1 perry perry   6 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry 206 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry  62 Oct 12 20:02 web
+
+./build/flutter_assets/packages/flutter_local_notifications_web/web:
+total 4
+drwxr-xr-x 1 perry perry   62 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry    6 Oct 12 20:02 ..
+-rw-r--r-- 1 perry perry 3407 Oct 31 16:39 notifications_service_worker.js
+
+./build/flutter_assets/packages/flutter_math_fork:
+total 0
+drwxr-xr-x 1 perry perry   6 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry 206 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry  22 Oct 12 20:02 lib
+
+./build/flutter_assets/packages/flutter_math_fork/lib:
+total 0
+drwxr-xr-x 1 perry perry 22 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry  6 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry 10 Oct 12 20:02 katex_fonts
+
+./build/flutter_assets/packages/flutter_math_fork/lib/katex_fonts:
+total 0
+drwxr-xr-x 1 perry perry  10 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry  22 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry 954 Oct 12 20:02 fonts
+
+./build/flutter_assets/packages/flutter_math_fork/lib/katex_fonts/fonts:
+total 660
+drwxr-xr-x 1 perry perry   954 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry    10 Oct 12 20:02 ..
+-rw-r--r-- 1 perry perry 70936 Oct 31 16:39 KaTeX_AMS-Regular.ttf
+-rw-r--r-- 1 perry perry 18208 Oct 31 16:39 KaTeX_Caligraphic-Bold.ttf
+-rw-r--r-- 1 perry perry 17564 Oct 31 16:39 KaTeX_Caligraphic-Regular.ttf
+-rw-r--r-- 1 perry perry 24400 Oct 31 16:39 KaTeX_Fraktur-Bold.ttf
+-rw-r--r-- 1 perry perry 23904 Oct 31 16:39 KaTeX_Fraktur-Regular.ttf
+-rw-r--r-- 1 perry perry 43364 Oct 31 16:39 KaTeX_Main-BoldItalic.ttf
+-rw-r--r-- 1 perry perry 59704 Oct 31 16:39 KaTeX_Main-Bold.ttf
+-rw-r--r-- 1 perry perry 46536 Oct 31 16:39 KaTeX_Main-Italic.ttf
+-rw-r--r-- 1 perry perry 68376 Oct 31 16:39 KaTeX_Main-Regular.ttf
+-rw-r--r-- 1 perry perry 38184 Oct 31 16:39 KaTeX_Math-BoldItalic.ttf
+-rw-r--r-- 1 perry perry 39912 Oct 31 16:39 KaTeX_Math-Italic.ttf
+-rw-r--r-- 1 perry perry 32588 Oct 31 16:39 KaTeX_SansSerif-Bold.ttf
+-rw-r--r-- 1 perry perry 29860 Oct 31 16:39 KaTeX_SansSerif-Italic.ttf
+-rw-r--r-- 1 perry perry 28708 Oct 31 16:39 KaTeX_SansSerif-Regular.ttf
+-rw-r--r-- 1 perry perry 23520 Oct 31 16:39 KaTeX_Script-Regular.ttf
+-rw-r--r-- 1 perry perry 11932 Oct 31 16:39 KaTeX_Size1-Regular.ttf
+-rw-r--r-- 1 perry perry 11080 Oct 31 16:39 KaTeX_Size2-Regular.ttf
+-rw-r--r-- 1 perry perry  7028 Oct 31 16:39 KaTeX_Size3-Regular.ttf
+-rw-r--r-- 1 perry perry 10008 Oct 31 16:39 KaTeX_Size4-Regular.ttf
+-rw-r--r-- 1 perry perry 34560 Oct 31 16:39 KaTeX_Typewriter-Regular.ttf
+
+./build/flutter_assets/packages/gpt_markdown:
+total 0
+drwxr-xr-x 1 perry perry   6 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry 206 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry  10 Oct 12 20:02 lib
+
+./build/flutter_assets/packages/gpt_markdown/lib:
+total 0
+drwxr-xr-x 1 perry perry 10 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry  6 Oct 12 20:02 ..
+drwxr-xr-x 1 perry perry 50 Oct 12 20:02 fonts
+
+./build/flutter_assets/packages/gpt_markdown/lib/fonts:
+total 268
+drwxr-xr-x 1 perry perry     50 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry     10 Oct 12 20:02 ..
+-rw-r--r-- 1 perry perry 273900 Oct 31 16:39 JetBrainsMono-Regular.ttf
+
+./build/flutter_assets/shaders:
+total 44
+drwxr-xr-x 1 perry perry    70 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   242 Oct 12 20:02 ..
+-rw-r--r-- 1 perry perry 21856 Oct 31 16:39 ink_sparkle.frag
+-rw-r--r-- 1 perry perry 17616 Oct 31 16:39 stretch_effect.frag
+
+./build/linux:
+total 0
+drwxr-xr-x 1 perry perry   6 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 436 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  10 Sep 30 23:59 x64
+
+./build/linux/x64:
+total 0
+drwxr-xr-x 1 perry perry  10 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry   6 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry 290 Oct 31 16:39 debug
+
+./build/linux/x64/debug:
+total 516
+drwxr-xr-x 1 perry perry    290 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     10 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 150059 Oct 31 16:38 build.ninja
+drwxr-xr-x 1 perry perry     30 Oct 31 16:39 bundle
+-rw-r--r-- 1 perry perry  70070 Oct 31 16:38 CMakeCache.txt
+drwxr-xr-x 1 perry perry    248 Oct 31 16:38 CMakeFiles
+-rw-r--r-- 1 perry perry  16497 Oct 31 16:38 cmake_install.cmake
+drwxr-xr-x 1 perry perry     58 Oct 31 16:38 flutter
+-rw-r--r-- 1 perry perry  11793 Oct 31 16:39 install_manifest.txt
+drwxr-xr-x 1 perry perry     16 Oct 31 16:39 intermediates_do_not_run
+-rw-r--r-- 1 perry perry 251396 Oct 31 16:39 .ninja_deps
+-rw-r--r-- 1 perry perry  14612 Oct 31 16:39 .ninja_log
+drwxr-xr-x 1 perry perry    314 Sep 30 23:59 plugins
+drwxr-xr-x 1 perry perry     58 Oct 31 16:38 runner
+
+./build/linux/x64/debug/bundle:
+total 56
+drwxr-xr-x 1 perry perry    30 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   290 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry    48 Oct 31 16:39 data
+drwxr-xr-x 1 perry perry   634 Oct 31 16:39 lib
+-rwxr-xr-x 1 perry perry 54624 Oct 31 16:39 ps_books
+
+./build/linux/x64/debug/bundle/data:
+total 848
+drwxr-xr-x 1 perry perry     48 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     30 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry    242 Oct 31 16:39 flutter_assets
+-rw-r--r-- 1 perry perry 864880 Oct 31 16:38 icudtl.dat
+
+./build/linux/x64/debug/bundle/data/flutter_assets:
+total 129752
+drwxr-xr-x 1 perry perry       242 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry        48 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry      6759 Oct 31 16:39 AssetManifest.bin
+drwxr-xr-x 1 perry perry        64 Oct 31 16:39 assets
+-rw-r--r-- 1 perry perry      2975 Oct 31 16:39 FontManifest.json
+drwxr-xr-x 1 perry perry        50 Oct 31 16:39 fonts
+-rw-r--r-- 1 perry perry 132686232 Oct 31 16:39 kernel_blob.bin
+-rw-r--r-- 1 perry perry       245 Oct 31 16:39 NativeAssetsManifest.json
+-rw-r--r-- 1 perry perry    153692 Oct 31 16:39 NOTICES.Z
+drwxr-xr-x 1 perry perry       206 Oct 31 16:39 packages
+drwxr-xr-x 1 perry perry        70 Oct 31 16:39 shaders
+-rw-r--r-- 1 perry perry        86 Oct 31 16:39 version.json
+
+./build/linux/x64/debug/bundle/data/flutter_assets/assets:
+total 196
+drwxr-xr-x 1 perry perry     64 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    242 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry     96 Oct 31 16:39 docx
+drwxr-xr-x 1 perry perry    688 Oct 31 16:39 foliate
+-rw-r--r-- 1 perry perry 200141 Oct 31 16:39 no_book.jpg
+drwxr-xr-x 1 perry perry    112 Oct 31 16:39 pptx
+drwxr-xr-x 1 perry perry     28 Oct 31 16:39 sounds
+
+./build/linux/x64/debug/bundle/data/flutter_assets/assets/docx:
+total 208
+drwxr-xr-x 1 perry perry     96 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     64 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 198873 Oct 31 16:39 docx-preview.min.js
+-rw-r--r-- 1 perry perry    552 Oct 31 16:39 index.html
+-rw-r--r-- 1 perry perry   1101 Oct 31 16:39 script.js
+-rw-r--r-- 1 perry perry   1081 Oct 31 16:39 styles.css
+
+./build/linux/x64/debug/bundle/data/flutter_assets/assets/foliate:
+total 984
+drwxr-xr-x 1 perry perry    688 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     64 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry   1811 Oct 31 16:39 comic-book.js
+-rw-r--r-- 1 perry perry   7898 Oct 31 16:39 dict.js
+-rw-r--r-- 1 perry perry  13233 Oct 31 16:39 epubcfi.js
+-rw-r--r-- 1 perry perry  43685 Oct 31 16:39 epub.js
+-rw-r--r-- 1 perry perry    789 Oct 31 16:39 eslint.config.js
+-rw-r--r-- 1 perry perry  12273 Oct 31 16:39 fb2.js
+-rw-r--r-- 1 perry perry  12008 Oct 31 16:39 fixed-layout.js
+-rw-r--r-- 1 perry perry 559134 Oct 31 16:39 foliate.bundle.js
+-rw-r--r-- 1 perry perry   4161 Oct 31 16:39 footnotes.js
+-rw-r--r-- 1 perry perry   1070 Oct 31 16:39 LICENSE
+-rw-r--r-- 1 perry perry   7212 Oct 31 16:39 mobi.html
+-rw-r--r-- 1 perry perry  48573 Oct 31 16:39 mobi.js
+-rw-r--r-- 1 perry perry  10672 Oct 31 16:39 opds.js
+-rw-r--r-- 1 perry perry   7051 Oct 31 16:39 overlayer.js
+-rw-r--r-- 1 perry perry    986 Oct 31 16:39 package.json
+-rw-r--r-- 1 perry perry  40859 Oct 31 16:39 package-lock.json
+-rw-r--r-- 1 perry perry  44222 Oct 31 16:39 paginator.js
+-rw-r--r-- 1 perry perry   7089 Oct 31 16:39 pdf.js
+-rw-r--r-- 1 perry perry  23424 Oct 31 16:39 pnpm-lock.yaml
+-rw-r--r-- 1 perry perry   4255 Oct 31 16:39 progress.js
+-rw-r--r-- 1 perry perry   3127 Oct 31 16:39 quote-image.js
+-rw-r--r-- 1 perry perry   7671 Oct 31 16:39 reader.html
+-rw-r--r-- 1 perry perry   8884 Oct 31 16:39 reader.js
+-rw-r--r-- 1 perry perry  22828 Oct 31 16:39 README.md
+-rw-r--r-- 1 perry perry   1082 Oct 31 16:39 rollup.config.js
+-rw-r--r-- 1 perry perry  12493 Oct 31 16:39 script.js
+-rw-r--r-- 1 perry perry   5651 Oct 31 16:39 search.js
+-rw-r--r-- 1 perry perry   1531 Oct 31 16:39 text-walker.js
+-rw-r--r-- 1 perry perry   9568 Oct 31 16:39 tts.js
+drwxr-xr-x 1 perry perry     28 Oct 31 16:39 ui
+-rw-r--r-- 1 perry perry   2010 Oct 31 16:39 uri-template.js
+drwxr-xr-x 1 perry perry     30 Oct 31 16:39 vendor
+-rw-r--r-- 1 perry perry  22850 Oct 31 16:39 view.js
+
+./build/linux/x64/debug/bundle/data/flutter_assets/assets/foliate/ui:
+total 12
+drwxr-xr-x 1 perry perry   28 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry  688 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 1518 Oct 31 16:39 menu.js
+-rw-r--r-- 1 perry perry 6085 Oct 31 16:39 tree.js
+
+./build/linux/x64/debug/bundle/data/flutter_assets/assets/foliate/vendor:
+total 40
+drwxr-xr-x 1 perry perry    30 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   688 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry  3857 Oct 31 16:39 fflate.js
+-rw-r--r-- 1 perry perry 36512 Oct 31 16:39 zip.js
+
+./build/linux/x64/debug/bundle/data/flutter_assets/assets/pptx:
+total 1128
+drwxr-xr-x 1 perry perry     112 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry      64 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 1135319 Oct 31 16:39 aiden0z-pptx-renderer.es.js
+-rw-r--r-- 1 perry perry    1702 Oct 31 16:39 index.html
+-rw-r--r-- 1 perry perry    6037 Oct 31 16:39 script.js
+-rw-r--r-- 1 perry perry    3352 Oct 31 16:39 styles.css
+
+./build/linux/x64/debug/bundle/data/flutter_assets/assets/sounds:
+total 432
+drwxr-xr-x 1 perry perry     28 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     64 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 439718 Oct 31 16:39 bell-notif.wav
+
+./build/linux/x64/debug/bundle/data/flutter_assets/fonts:
+total 1608
+drwxr-xr-x 1 perry perry      50 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     242 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 1645184 Oct 31 16:39 MaterialIcons-Regular.otf
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages:
+total 0
+drwxr-xr-x 1 perry perry 206 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry 242 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  12 Oct 31 16:39 cupertino_icons
+drwxr-xr-x 1 perry perry  12 Oct 31 16:39 flutter_charset_detector_web
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 flutter_local_notifications_web
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 flutter_math_fork
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 gpt_markdown
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons:
+total 0
+drwxr-xr-x 1 perry perry  12 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry 206 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  36 Oct 31 16:39 assets
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets:
+total 252
+drwxr-xr-x 1 perry perry     36 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     12 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 257628 Oct 31 16:39 CupertinoIcons.ttf
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_charset_detector_web:
+total 0
+drwxr-xr-x 1 perry perry  12 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry 206 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 assets
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_charset_detector_web/assets:
+total 0
+drwxr-xr-x 1 perry perry  6 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry 12 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry 32 Oct 31 16:39 web
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_charset_detector_web/assets/web:
+total 332
+drwxr-xr-x 1 perry perry     32 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry      6 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 339263 Oct 31 16:39 jschardet.min.js
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_local_notifications_web:
+total 0
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry 206 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  62 Oct 31 16:39 web
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_local_notifications_web/web:
+total 4
+drwxr-xr-x 1 perry perry   62 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    6 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 3407 Oct 31 16:39 notifications_service_worker.js
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_math_fork:
+total 0
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry 206 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  22 Oct 31 16:39 lib
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_math_fork/lib:
+total 0
+drwxr-xr-x 1 perry perry 22 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry  6 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry 10 Oct 31 16:39 katex_fonts
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_math_fork/lib/katex_fonts:
+total 0
+drwxr-xr-x 1 perry perry  10 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry  22 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry 954 Oct 31 16:39 fonts
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/flutter_math_fork/lib/katex_fonts/fonts:
+total 660
+drwxr-xr-x 1 perry perry   954 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    10 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 70936 Oct 31 16:39 KaTeX_AMS-Regular.ttf
+-rw-r--r-- 1 perry perry 18208 Oct 31 16:39 KaTeX_Caligraphic-Bold.ttf
+-rw-r--r-- 1 perry perry 17564 Oct 31 16:39 KaTeX_Caligraphic-Regular.ttf
+-rw-r--r-- 1 perry perry 24400 Oct 31 16:39 KaTeX_Fraktur-Bold.ttf
+-rw-r--r-- 1 perry perry 23904 Oct 31 16:39 KaTeX_Fraktur-Regular.ttf
+-rw-r--r-- 1 perry perry 43364 Oct 31 16:39 KaTeX_Main-BoldItalic.ttf
+-rw-r--r-- 1 perry perry 59704 Oct 31 16:39 KaTeX_Main-Bold.ttf
+-rw-r--r-- 1 perry perry 46536 Oct 31 16:39 KaTeX_Main-Italic.ttf
+-rw-r--r-- 1 perry perry 68376 Oct 31 16:39 KaTeX_Main-Regular.ttf
+-rw-r--r-- 1 perry perry 38184 Oct 31 16:39 KaTeX_Math-BoldItalic.ttf
+-rw-r--r-- 1 perry perry 39912 Oct 31 16:39 KaTeX_Math-Italic.ttf
+-rw-r--r-- 1 perry perry 32588 Oct 31 16:39 KaTeX_SansSerif-Bold.ttf
+-rw-r--r-- 1 perry perry 29860 Oct 31 16:39 KaTeX_SansSerif-Italic.ttf
+-rw-r--r-- 1 perry perry 28708 Oct 31 16:39 KaTeX_SansSerif-Regular.ttf
+-rw-r--r-- 1 perry perry 23520 Oct 31 16:39 KaTeX_Script-Regular.ttf
+-rw-r--r-- 1 perry perry 11932 Oct 31 16:39 KaTeX_Size1-Regular.ttf
+-rw-r--r-- 1 perry perry 11080 Oct 31 16:39 KaTeX_Size2-Regular.ttf
+-rw-r--r-- 1 perry perry  7028 Oct 31 16:39 KaTeX_Size3-Regular.ttf
+-rw-r--r-- 1 perry perry 10008 Oct 31 16:39 KaTeX_Size4-Regular.ttf
+-rw-r--r-- 1 perry perry 34560 Oct 31 16:39 KaTeX_Typewriter-Regular.ttf
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/gpt_markdown:
+total 0
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry 206 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  10 Oct 31 16:39 lib
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/gpt_markdown/lib:
+total 0
+drwxr-xr-x 1 perry perry 10 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry  6 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry 50 Oct 31 16:39 fonts
+
+./build/linux/x64/debug/bundle/data/flutter_assets/packages/gpt_markdown/lib/fonts:
+total 268
+drwxr-xr-x 1 perry perry     50 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     10 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 273900 Oct 31 16:39 JetBrainsMono-Regular.ttf
+
+./build/linux/x64/debug/bundle/data/flutter_assets/shaders:
+total 44
+drwxr-xr-x 1 perry perry    70 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   242 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry 21856 Oct 31 16:39 ink_sparkle.frag
+-rw-r--r-- 1 perry perry 17616 Oct 31 16:39 stretch_effect.frag
+
+./build/linux/x64/debug/bundle/lib:
+total 55468
+drwxr-xr-x 1 perry perry      634 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry       30 Oct 31 16:39 ..
+-rw-r--r-- 1 perry perry   606840 Oct 31 16:39 libaudioplayers_linux_plugin.so
+-rw-r--r-- 1 perry perry    45832 Oct 31 16:39 libcharset_converter_plugin.so
+-rw-r--r-- 1 perry perry   603376 Oct 31 16:39 libdesktop_webview_window_plugin.so
+-rw-r--r-- 1 perry perry 43339464 Oct 31 16:38 libflutter_linux_gtk.so
+-rw-r--r-- 1 perry perry  1924432 Oct 31 16:39 libflutter_secure_storage_linux_plugin.so
+-rw-r--r-- 1 perry perry  7583000 Oct 31 16:39 libpdfium.so
+-rw-r--r-- 1 perry perry    38048 Oct 31 16:39 libpdf_renderer_bridge_plugin.so
+-rw-r--r-- 1 perry perry  1793240 Oct 31 16:39 libsqlite3.so
+-rw-r--r-- 1 perry perry   551256 Oct 31 16:39 libunrar.so
+-rw-r--r-- 1 perry perry    77616 Oct 31 16:39 liburl_launcher_linux_plugin.so
+-rw-r--r-- 1 perry perry   177176 Oct 31 16:39 libwebview_all_linux_plugin.so
+-rw-r--r-- 1 perry perry    36648 Oct 31 16:39 libwindow_to_front_plugin.so
+
+./build/linux/x64/debug/CMakeFiles:
+total 280
+drwxr-xr-x 1 perry perry    248 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry    290 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry    294 Sep 30 23:59 4.4.3
+drwxr-xr-x 1 perry perry    294 Oct 31 16:38 4.4.4
+-rw-r--r-- 1 perry perry     85 Oct 31 16:38 cmake.check_cache
+-rw-r--r-- 1 perry perry 250807 Oct 31 16:38 CMakeConfigureLog.yaml
+drwxr-xr-x 1 perry perry      0 Oct 31 16:38 CMakeScratch
+-rw-r--r-- 1 perry perry   1506 Oct 31 16:38 InstallScripts.json
+drwxr-xr-x 1 perry perry      0 Oct 31 16:38 pkgRedirects
+-rw-r--r-- 1 perry perry   8301 Oct 31 16:38 rules.ninja
+-rw-r--r-- 1 perry perry  10350 Oct 31 16:38 TargetDirectories.txt
+
+./build/linux/x64/debug/CMakeFiles/4.4.3:
+total 48
+drwxr-xr-x 1 perry perry   294 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry   248 Oct 31 16:38 ..
+-rw-r--r-- 1 perry perry  2938 Sep 30 23:59 CMakeCCompiler.cmake
+-rw-r--r-- 1 perry perry  6373 Sep 30 23:59 CMakeCXXCompiler.cmake
+-rwxr-xr-x 1 perry perry 16040 Sep 30 23:59 CMakeDetermineCompilerABI_C.bin
+-rwxr-xr-x 1 perry perry 16064 Sep 30 23:59 CMakeDetermineCompilerABI_CXX.bin
+-rw-r--r-- 1 perry perry   386 Sep 30 23:59 CMakeSystem.cmake
+drwxr-xr-x 1 perry perry    52 Sep 30 23:59 CompilerIdC
+drwxr-xr-x 1 perry perry    60 Sep 30 23:59 CompilerIdCXX
+
+./build/linux/x64/debug/CMakeFiles/4.4.3/CompilerIdC:
+total 48
+drwxr-xr-x 1 perry perry    52 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry   294 Sep 30 23:59 ..
+-rwxr-xr-x 1 perry perry 16104 Sep 30 23:59 a.out
+-rw-r--r-- 1 perry perry 29029 Sep 30 23:59 CMakeCCompilerId.c
+drwxr-xr-x 1 perry perry     0 Sep 30 23:59 tmp
+
+./build/linux/x64/debug/CMakeFiles/4.4.3/CompilerIdC/tmp:
+total 0
+drwxr-xr-x 1 perry perry  0 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 52 Sep 30 23:59 ..
+
+./build/linux/x64/debug/CMakeFiles/4.4.3/CompilerIdCXX:
+total 48
+drwxr-xr-x 1 perry perry    60 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry   294 Sep 30 23:59 ..
+-rwxr-xr-x 1 perry perry 16112 Sep 30 23:59 a.out
+-rw-r--r-- 1 perry perry 29651 Sep 30 23:59 CMakeCXXCompilerId.cpp
+drwxr-xr-x 1 perry perry     0 Sep 30 23:59 tmp
+
+./build/linux/x64/debug/CMakeFiles/4.4.3/CompilerIdCXX/tmp:
+total 0
+drwxr-xr-x 1 perry perry  0 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 60 Sep 30 23:59 ..
+
+./build/linux/x64/debug/CMakeFiles/4.4.4:
+total 48
+drwxr-xr-x 1 perry perry   294 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry   248 Oct 31 16:38 ..
+-rw-r--r-- 1 perry perry  3018 Oct 31 16:38 CMakeCCompiler.cmake
+-rw-r--r-- 1 perry perry  6453 Oct 31 16:38 CMakeCXXCompiler.cmake
+-rwxr-xr-x 1 perry perry 16040 Oct 31 16:38 CMakeDetermineCompilerABI_C.bin
+-rwxr-xr-x 1 perry perry 16064 Oct 31 16:38 CMakeDetermineCompilerABI_CXX.bin
+-rw-r--r-- 1 perry perry   390 Oct 31 16:38 CMakeSystem.cmake
+drwxr-xr-x 1 perry perry    52 Oct 31 16:38 CompilerIdC
+drwxr-xr-x 1 perry perry    60 Oct 31 16:38 CompilerIdCXX
+
+./build/linux/x64/debug/CMakeFiles/4.4.4/CompilerIdC:
+total 48
+drwxr-xr-x 1 perry perry    52 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry   294 Oct 31 16:38 ..
+-rwxr-xr-x 1 perry perry 16104 Oct 31 16:38 a.out
+-rw-r--r-- 1 perry perry 29029 Oct 31 16:38 CMakeCCompilerId.c
+drwxr-xr-x 1 perry perry     0 Oct 31 16:38 tmp
+
+./build/linux/x64/debug/CMakeFiles/4.4.4/CompilerIdC/tmp:
+total 0
+drwxr-xr-x 1 perry perry  0 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry 52 Oct 31 16:38 ..
+
+./build/linux/x64/debug/CMakeFiles/4.4.4/CompilerIdCXX:
+total 48
+drwxr-xr-x 1 perry perry    60 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry   294 Oct 31 16:38 ..
+-rwxr-xr-x 1 perry perry 16112 Oct 31 16:38 a.out
+-rw-r--r-- 1 perry perry 29651 Oct 31 16:38 CMakeCXXCompilerId.cpp
+drwxr-xr-x 1 perry perry     0 Oct 31 16:38 tmp
+
+./build/linux/x64/debug/CMakeFiles/4.4.4/CompilerIdCXX/tmp:
+total 0
+drwxr-xr-x 1 perry perry  0 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry 60 Oct 31 16:38 ..
+
+./build/linux/x64/debug/CMakeFiles/CMakeScratch:
+total 0
+drwxr-xr-x 1 perry perry   0 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry 248 Oct 31 16:38 ..
+
+./build/linux/x64/debug/CMakeFiles/pkgRedirects:
+total 0
+drwxr-xr-x 1 perry perry   0 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry 248 Oct 31 16:38 ..
+
+./build/linux/x64/debug/flutter:
+total 4
+drwxr-xr-x 1 perry perry   58 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry  290 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry    0 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry 1645 Oct 31 16:38 cmake_install.cmake
+
+./build/linux/x64/debug/flutter/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  0 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 58 Oct 31 16:38 ..
+
+./build/linux/x64/debug/intermediates_do_not_run:
+total 56
+drwxr-xr-x 1 perry perry    16 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   290 Oct 31 16:39 ..
+-rwxr-xr-x 1 perry perry 54624 Oct 31 16:39 ps_books
+
+./build/linux/x64/debug/plugins:
+total 0
+drwxr-xr-x 1 perry perry 314 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 290 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry 120 Oct 31 16:39 audioplayers_linux
+drwxr-xr-x 1 perry perry 118 Oct 31 16:39 charset_converter
+drwxr-xr-x 1 perry perry 128 Oct 31 16:39 desktop_webview_window
+drwxr-xr-x 1 perry perry 140 Oct 31 16:39 flutter_secure_storage_linux
+drwxr-xr-x 1 perry perry  70 Oct 31 16:38 jni
+drwxr-xr-x 1 perry perry 122 Oct 31 16:39 pdf_renderer_bridge
+drwxr-xr-x 1 perry perry 120 Oct 31 16:39 url_launcher_linux
+drwxr-xr-x 1 perry perry 118 Oct 31 16:39 webview_all_linux
+drwxr-xr-x 1 perry perry 114 Oct 31 16:39 window_to_front
+
+./build/linux/x64/debug/plugins/audioplayers_linux:
+total 600
+drwxr-xr-x 1 perry perry    120 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry     58 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry   1716 Oct 31 16:38 cmake_install.cmake
+-rwxr-xr-x 1 perry perry 606840 Oct 31 16:39 libaudioplayers_linux_plugin.so
+
+./build/linux/x64/debug/plugins/audioplayers_linux/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  58 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 120 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  94 Oct 31 16:39 audioplayers_linux_plugin.dir
+
+./build/linux/x64/debug/plugins/audioplayers_linux/CMakeFiles/audioplayers_linux_plugin.dir:
+total 1072
+drwxr-xr-x 1 perry perry     94 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     58 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 459320 Oct 31 16:39 audio_player.cc.o
+-rw-r--r-- 1 perry perry 633480 Oct 31 16:39 audioplayers_linux_plugin.cc.o
+
+./build/linux/x64/debug/plugins/charset_converter:
+total 52
+drwxr-xr-x 1 perry perry   118 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry    56 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry  1714 Oct 31 16:38 cmake_install.cmake
+-rwxr-xr-x 1 perry perry 45832 Oct 31 16:39 libcharset_converter_plugin.so
+
+./build/linux/x64/debug/plugins/charset_converter/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  56 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 118 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  58 Oct 31 16:39 charset_converter_plugin.dir
+
+./build/linux/x64/debug/plugins/charset_converter/CMakeFiles/charset_converter_plugin.dir:
+total 48
+drwxr-xr-x 1 perry perry    58 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    56 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 47968 Oct 31 16:39 charset_converter_plugin.cc.o
+
+./build/linux/x64/debug/plugins/desktop_webview_window:
+total 596
+drwxr-xr-x 1 perry perry    128 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry     66 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry   1724 Oct 31 16:38 cmake_install.cmake
+-rwxr-xr-x 1 perry perry 603376 Oct 31 16:39 libdesktop_webview_window_plugin.so
+
+./build/linux/x64/debug/plugins/desktop_webview_window/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  66 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 128 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry 160 Oct 31 16:39 desktop_webview_window_plugin.dir
+
+./build/linux/x64/debug/plugins/desktop_webview_window/CMakeFiles/desktop_webview_window_plugin.dir:
+total 844
+drwxr-xr-x 1 perry perry    160 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     66 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 329960 Oct 31 16:39 desktop_webview_window_plugin.cc.o
+-rw-r--r-- 1 perry perry 119608 Oct 31 16:39 message_channel_plugin.cc.o
+-rw-r--r-- 1 perry perry 409104 Oct 31 16:39 webview_window.cc.o
+
+./build/linux/x64/debug/plugins/flutter_secure_storage_linux:
+total 1884
+drwxr-xr-x 1 perry perry     140 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry     314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry      78 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry    1736 Oct 31 16:38 cmake_install.cmake
+-rwxr-xr-x 1 perry perry 1924432 Oct 31 16:39 libflutter_secure_storage_linux_plugin.so
+
+./build/linux/x64/debug/plugins/flutter_secure_storage_linux/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  78 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 140 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  80 Oct 31 16:39 flutter_secure_storage_linux_plugin.dir
+
+./build/linux/x64/debug/plugins/flutter_secure_storage_linux/CMakeFiles/flutter_secure_storage_linux_plugin.dir:
+total 2652
+drwxr-xr-x 1 perry perry      80 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry      78 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 2714336 Oct 31 16:39 flutter_secure_storage_linux_plugin.cc.o
+
+./build/linux/x64/debug/plugins/jni:
+total 4
+drwxr-xr-x 1 perry perry   70 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry  314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry    0 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry 1901 Oct 31 16:38 cmake_install.cmake
+drwxr-xr-x 1 perry perry   58 Oct 31 16:38 shared
+
+./build/linux/x64/debug/plugins/jni/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  0 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 70 Oct 31 16:38 ..
+
+./build/linux/x64/debug/plugins/jni/shared:
+total 4
+drwxr-xr-x 1 perry perry   58 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry   70 Oct 31 16:38 ..
+drwxr-xr-x 1 perry perry    0 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry 1691 Oct 31 16:38 cmake_install.cmake
+
+./build/linux/x64/debug/plugins/jni/shared/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  0 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 58 Oct 31 16:38 ..
+
+./build/linux/x64/debug/plugins/pdf_renderer_bridge:
+total 44
+drwxr-xr-x 1 perry perry   122 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry    60 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry  1718 Oct 31 16:38 cmake_install.cmake
+-rwxr-xr-x 1 perry perry 38048 Oct 31 16:39 libpdf_renderer_bridge_plugin.so
+
+./build/linux/x64/debug/plugins/pdf_renderer_bridge/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  60 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 122 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  62 Oct 31 16:39 pdf_renderer_bridge_plugin.dir
+
+./build/linux/x64/debug/plugins/pdf_renderer_bridge/CMakeFiles/pdf_renderer_bridge_plugin.dir:
+total 36
+drwxr-xr-x 1 perry perry    62 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    60 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 35168 Oct 31 16:39 pdf_renderer_bridge_plugin.cc.o
+
+./build/linux/x64/debug/plugins/url_launcher_linux:
+total 80
+drwxr-xr-x 1 perry perry   120 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry    58 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry  1716 Oct 31 16:38 cmake_install.cmake
+-rwxr-xr-x 1 perry perry 77616 Oct 31 16:39 liburl_launcher_linux_plugin.so
+
+./build/linux/x64/debug/plugins/url_launcher_linux/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  58 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 120 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  78 Oct 31 16:39 url_launcher_linux_plugin.dir
+
+./build/linux/x64/debug/plugins/url_launcher_linux/CMakeFiles/url_launcher_linux_plugin.dir:
+total 100
+drwxr-xr-x 1 perry perry    78 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    58 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 63976 Oct 31 16:39 messages.g.cc.o
+-rw-r--r-- 1 perry perry 35816 Oct 31 16:39 url_launcher_plugin.cc.o
+
+./build/linux/x64/debug/plugins/webview_all_linux:
+total 180
+drwxr-xr-x 1 perry perry    118 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry     56 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry   1714 Oct 31 16:38 cmake_install.cmake
+-rwxr-xr-x 1 perry perry 177176 Oct 31 16:39 libwebview_all_linux_plugin.so
+
+./build/linux/x64/debug/plugins/webview_all_linux/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  56 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 118 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 webview_all_linux_plugin.dir
+
+./build/linux/x64/debug/plugins/webview_all_linux/CMakeFiles/webview_all_linux_plugin.dir:
+total 0
+drwxr-xr-x 1 perry perry  6 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry 56 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry 54 Sep 30 23:59 src
+
+./build/linux/x64/debug/plugins/webview_all_linux/CMakeFiles/webview_all_linux_plugin.dir/src:
+total 0
+drwxr-xr-x 1 perry perry  54 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry   6 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  50 Oct 31 16:39 common
+drwxr-xr-x 1 perry perry  34 Oct 31 16:39 platform
+drwxr-xr-x 1 perry perry  92 Oct 31 16:39 plugin
+drwxr-xr-x 1 perry perry 136 Oct 31 16:39 webview
+
+./build/linux/x64/debug/plugins/webview_all_linux/CMakeFiles/webview_all_linux_plugin.dir/src/common:
+total 20
+drwxr-xr-x 1 perry perry    50 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    54 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 19760 Oct 31 16:39 method_channel_utils.cc.o
+
+./build/linux/x64/debug/plugins/webview_all_linux/CMakeFiles/webview_all_linux_plugin.dir/src/platform:
+total 24
+drwxr-xr-x 1 perry perry    34 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    54 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 24496 Oct 31 16:39 flutter_view.cc.o
+
+./build/linux/x64/debug/plugins/webview_all_linux/CMakeFiles/webview_all_linux_plugin.dir/src/plugin:
+total 56
+drwxr-xr-x 1 perry perry    92 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    54 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 30528 Oct 31 16:39 root_channel.cc.o
+-rw-r--r-- 1 perry perry 23240 Oct 31 16:39 webview_all_linux_plugin.cc.o
+
+./build/linux/x64/debug/plugins/webview_all_linux/CMakeFiles/webview_all_linux_plugin.dir/src/webview:
+total 196
+drwxr-xr-x 1 perry perry   136 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    54 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 83832 Oct 31 16:39 linux_webview.cc.o
+-rw-r--r-- 1 perry perry 38976 Oct 31 16:39 webview_javascript.cc.o
+-rw-r--r-- 1 perry perry 71960 Oct 31 16:39 webview_method_handler.cc.o
+
+./build/linux/x64/debug/plugins/window_to_front:
+total 40
+drwxr-xr-x 1 perry perry   114 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry   314 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry    52 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry  1710 Oct 31 16:38 cmake_install.cmake
+-rwxr-xr-x 1 perry perry 36648 Oct 31 16:39 libwindow_to_front_plugin.so
+
+./build/linux/x64/debug/plugins/window_to_front/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry  52 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 114 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  54 Oct 31 16:39 window_to_front_plugin.dir
+
+./build/linux/x64/debug/plugins/window_to_front/CMakeFiles/window_to_front_plugin.dir:
+total 36
+drwxr-xr-x 1 perry perry    54 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    52 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 32840 Oct 31 16:39 window_to_front_plugin.cc.o
+
+./build/linux/x64/debug/runner:
+total 4
+drwxr-xr-x 1 perry perry   58 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry  290 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry   24 Sep 30 23:59 CMakeFiles
+-rw-r--r-- 1 perry perry 1643 Oct 31 16:38 cmake_install.cmake
+
+./build/linux/x64/debug/runner/CMakeFiles:
+total 0
+drwxr-xr-x 1 perry perry 24 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 58 Oct 31 16:38 ..
+drwxr-xr-x 1 perry perry 60 Oct 31 16:39 ps_books.dir
+
+./build/linux/x64/debug/runner/CMakeFiles/ps_books.dir:
+total 60
+drwxr-xr-x 1 perry perry    60 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    24 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry    14 Sep 30 23:59 __
+-rw-r--r-- 1 perry perry 13272 Oct 31 16:39 main.cc.o
+-rw-r--r-- 1 perry perry 41032 Oct 31 16:39 my_application.cc.o
+
+./build/linux/x64/debug/runner/CMakeFiles/ps_books.dir/__:
+total 0
+drwxr-xr-x 1 perry perry 14 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 60 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry 64 Oct 31 16:39 flutter
+
+./build/linux/x64/debug/runner/CMakeFiles/ps_books.dir/__/flutter:
+total 20
+drwxr-xr-x 1 perry perry    64 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry    14 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 16560 Oct 31 16:39 generated_plugin_registrant.cc.o
+
+./build/native_assets:
+total 0
+drwxr-xr-x 1 perry perry  10 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry 436 Oct 31 16:39 ..
+drwxr-xr-x 1 perry perry  72 Oct 31 16:39 linux
+
+./build/native_assets/linux:
+total 9700
+drwxr-xr-x 1 perry perry      72 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry      10 Oct 12 20:02 ..
+-rw-r--r-- 1 perry perry 7583000 Oct 31 16:39 libpdfium.so
+-rw-r--r-- 1 perry perry 1793240 Oct 31 16:39 libsqlite3.so
+-rwxr-xr-x 1 perry perry  551256 Oct 31 16:39 libunrar.so
+
+./.dart_tool:
+total 0
+drwxr-xr-x 1 perry perry  32 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry 366 Nov  7 15:32 ..
+drwxr-xr-x 1 perry perry 182 Oct 31 16:38 flutter_build
+drwxr-xr-x 1 perry perry  36 Sep 30 23:57 pub
+
+./.dart_tool/flutter_build:
+total 20
+drwxr-xr-x 1 perry perry   182 Oct 31 16:38 .
+drwxr-xr-x 1 perry perry    32 Sep 30 23:59 ..
+drwxr-xr-x 1 perry perry   830 Oct 31 16:39 73ec4793e61bd432286f118bb3a03bc4
+drwxr-xr-x 1 perry perry   830 Oct 12 20:02 c298ffa3903db53e955046d68d81690b
+-rw-r--r-- 1 perry perry 19676 Sep 30 23:59 dart_plugin_registrant.dart
+
+./.dart_tool/flutter_build/73ec4793e61bd432286f118bb3a03bc4:
+total 131220
+drwxr-xr-x 1 perry perry       830 Oct 31 16:39 .
+drwxr-xr-x 1 perry perry       182 Oct 31 16:38 ..
+-rw-r--r-- 1 perry perry 132686232 Oct 31 16:39 app.dill
+-rw-r--r-- 1 perry perry      4767 Oct 31 16:39 build_hooks.d
+-rw-r--r-- 1 perry perry      6033 Oct 31 16:39 build_hooks_result.json
+-rw-r--r-- 1 perry perry      5206 Oct 31 16:39 build_hooks.stamp
+-rw-r--r-- 1 perry perry     36155 Oct 31 16:39 debug_bundle_linux-x64_assets.stamp
+-rw-r--r-- 1 perry perry    704903 Oct 31 16:39 .filecache
+-rw-r--r-- 1 perry perry     35037 Oct 31 16:39 flutter_assets.d
+-rw-r--r-- 1 perry perry       196 Oct 31 16:38 gen_dart_plugin_registrant.stamp
+-rw-r--r-- 1 perry perry        26 Oct 31 16:38 gen_localizations.stamp
+-rw-r--r-- 1 perry perry       721 Oct 31 16:39 install_code_assets.d
+-rw-r--r-- 1 perry perry      1184 Oct 31 16:39 install_code_assets.stamp
+-rw-r--r-- 1 perry perry    394636 Oct 31 16:39 kernel_snapshot_program.d
+-rw-r--r-- 1 perry perry    404109 Oct 31 16:39 kernel_snapshot_program.stamp
+-rw-r--r-- 1 perry perry       127 Oct 31 16:39 link_hooks.d
+-rw-r--r-- 1 perry perry      5741 Oct 31 16:39 link_hooks_result.json
+-rw-r--r-- 1 perry perry       529 Oct 31 16:39 link_hooks.stamp
+-rw-r--r-- 1 perry perry      5620 Oct 31 16:38 linux_engine_sources.d
+-rw-r--r-- 1 perry perry       245 Oct 31 16:39 native_assets.json
+-rw-r--r-- 1 perry perry     11463 Oct 31 16:39 outputs.json
+-rw-r--r-- 1 perry perry         2 Oct 31 16:38 recorded_uses.json
+-rw-r--r-- 1 perry perry      5850 Oct 31 16:38 unpack_linux.stamp
+
+./.dart_tool/flutter_build/c298ffa3903db53e955046d68d81690b:
+total 131200
+drwxr-xr-x 1 perry perry       830 Oct 12 20:02 .
+drwxr-xr-x 1 perry perry       182 Oct 31 16:38 ..
+-rw-r--r-- 1 perry perry 132669360 Oct 12 20:02 app.dill
+-rw-r--r-- 1 perry perry      4767 Oct  1 00:00 build_hooks.d
+-rw-r--r-- 1 perry perry      6033 Oct  1 00:00 build_hooks_result.json
+-rw-r--r-- 1 perry perry      5206 Oct  1 00:00 build_hooks.stamp
+-rw-r--r-- 1 perry perry     36156 Oct 12 20:02 debug_bundle_linux-x64_assets.stamp
+-rw-r--r-- 1 perry perry    704903 Oct 12 20:02 .filecache
+-rw-r--r-- 1 perry perry     35038 Oct 12 20:02 flutter_assets.d
+-rw-r--r-- 1 perry perry       196 Sep 30 23:59 gen_dart_plugin_registrant.stamp
+-rw-r--r-- 1 perry perry        26 Oct 12 20:02 gen_localizations.stamp
+-rw-r--r-- 1 perry perry       721 Oct 12 20:02 install_code_assets.d
+-rw-r--r-- 1 perry perry      1184 Oct 12 20:02 install_code_assets.stamp
+-rw-r--r-- 1 perry perry    394636 Oct 12 20:02 kernel_snapshot_program.d
+-rw-r--r-- 1 perry perry    404109 Oct 12 20:02 kernel_snapshot_program.stamp
+-rw-r--r-- 1 perry perry       127 Oct 12 20:02 link_hooks.d
+-rw-r--r-- 1 perry perry      5741 Oct 12 20:02 link_hooks_result.json
+-rw-r--r-- 1 perry perry       529 Oct 12 20:02 link_hooks.stamp
+-rw-r--r-- 1 perry perry      5620 Sep 30 23:59 linux_engine_sources.d
+-rw-r--r-- 1 perry perry       245 Oct 12 20:02 native_assets.json
+-rw-r--r-- 1 perry perry     11463 Oct 12 20:02 outputs.json
+-rw-r--r-- 1 perry perry         2 Oct 12 20:02 recorded_uses.json
+-rw-r--r-- 1 perry perry      5850 Sep 30 23:59 unpack_linux.stamp
+
+./.dart_tool/pub:
+total 4
+drwxr-xr-x 1 perry perry 36 Sep 30 23:57 .
+drwxr-xr-x 1 perry perry 32 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry 34 Sep 30 23:57 workspace_ref.json
+
+./lib:
+total 16
+drwxr-xr-x 1 perry perry  158 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  366 Nov  7 15:32 ..
+drwxr-xr-x 1 perry perry   78 Sep 30 10:58 dbs
+drwxr-xr-x 1 perry perry   86 Sep 30 10:58 helpers
+-rwxr-xr-x 1 perry perry 4812 Sep 30 10:58 layout.dart
+-rwxr-xr-x 1 perry perry 7299 Sep 30 10:58 main.dart
+drwxr-xr-x 1 perry perry  228 Sep 30 10:58 models
+drwxr-xr-x 1 perry perry  266 Sep 30 10:58 readers
+drwxr-xr-x 1 perry perry  184 Sep 30 10:58 reader_utils
+drwxr-xr-x 1 perry perry  258 Sep 30 10:58 routes
+drwxr-xr-x 1 perry perry  264 Sep 30 10:58 services
+drwxr-xr-x 1 perry perry  404 Sep 30 10:58 state
+drwxr-xr-x 1 perry perry   86 Sep 30 10:58 tools
+
+./lib/dbs:
+total 264
+drwxr-xr-x 1 perry perry     78 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry    158 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry   5534 Sep 30 10:58 database.dart
+-rwxr-xr-x 1 perry perry 256846 Sep 30 10:58 database.g.dart
+-rwxr-xr-x 1 perry perry    266 Sep 30 10:58 initdb.dart
+
+./lib/helpers:
+total 24
+drwxr-xr-x 1 perry perry   86 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  158 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 7841 Sep 30 10:58 book_processor.dart
+-rwxr-xr-x 1 perry perry 5869 Sep 30 10:58 pickBooks.dart
+-rwxr-xr-x 1 perry perry 4638 Sep 30 10:58 utils.dart
+
+./lib/models:
+total 28
+drwxr-xr-x 1 perry perry  228 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  158 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1366 Sep 30 10:58 book_data.dart
+-rwxr-xr-x 1 perry perry  849 Sep 30 10:58 comic_book_model.dart
+-rwxr-xr-x 1 perry perry  246 Sep 30 10:58 downloader_models.dart
+-rwxr-xr-x 1 perry perry 2147 Sep 30 10:58 drive_book.dart
+-rwxr-xr-x 1 perry perry 1163 Sep 30 10:58 library_item.dart
+-rwxr-xr-x 1 perry perry 2000 Sep 30 10:58 target.dart
+-rwxr-xr-x 1 perry perry 1867 Sep 30 10:58 timetable.dart
+
+./lib/readers:
+total 140
+drwxr-xr-x 1 perry perry   266 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   158 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  1315 Sep 30 10:58 comic_reader.dart
+-rwxr-xr-x 1 perry perry  4463 Sep 30 10:58 docxReader.dart
+-rwxr-xr-x 1 perry perry 11385 Sep 30 10:58 epubReader.dart
+-rwxr-xr-x 1 perry perry 20194 Sep 30 10:58 fb2_reader.dart
+-rwxr-xr-x 1 perry perry  8027 Sep 30 10:58 mobiReader.dart
+-rwxr-xr-x 1 perry perry 26721 Sep 30 10:58 pdfReader.dart
+-rwxr-xr-x 1 perry perry  4433 Sep 30 10:58 pptReader.dart
+-rwxr-xr-x 1 perry perry 17545 Sep 30 10:58 reader.dart
+-rwxr-xr-x 1 perry perry 29527 Sep 30 10:58 reader_shell.dart
+
+./lib/reader_utils:
+total 28
+drwxr-xr-x 1 perry perry  184 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  158 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 7831 Sep 30 10:58 destinations_sheet.dart
+-rwxr-xr-x 1 perry perry 2941 Sep 30 10:58 immersive_mode.dart
+-rwxr-xr-x 1 perry perry 4015 Sep 30 10:58 reader_destination.dart
+-rwxr-xr-x 1 perry perry 5027 Sep 30 10:58 reader_utils.dart
+-rwxr-xr-x 1 perry perry 2787 Sep 30 10:58 theme.dart
+
+./lib/routes:
+total 88
+drwxr-xr-x 1 perry perry   258 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   158 Sep 30 10:58 ..
+drwxr-xr-x 1 perry perry   108 Sep 30 10:58 bookshelfComp
+-rwxr-xr-x 1 perry perry  2120 Sep 30 10:58 bookshelf.dart
+drwxr-xr-x 1 perry perry    12 Sep 30 10:58 downloadComp
+-rwxr-xr-x 1 perry perry 19557 Sep 30 10:58 download.dart
+drwxr-xr-x 1 perry perry   154 Sep 30 10:58 homeComp
+-rwxr-xr-x 1 perry perry 13463 Sep 30 10:58 home.dart
+-rwxr-xr-x 1 perry perry  7657 Sep 30 10:58 login.dart
+drwxr-xr-x 1 perry perry    30 Sep 30 10:58 settings_comp
+-rwxr-xr-x 1 perry perry 33418 Sep 30 10:58 settings.dart
+-rwxr-xr-x 1 perry perry  1488 Sep 30 10:58 study.dart
+drwxr-xr-x 1 perry perry   122 Sep 30 10:58 studyRouteComp
+
+./lib/routes/bookshelfComp:
+total 32
+drwxr-xr-x 1 perry perry   108 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   258 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  2732 Sep 30 10:58 drive_book_widget.dart
+-rwxr-xr-x 1 perry perry  9552 Sep 30 10:58 uploaded_books.dart
+-rwxr-xr-x 1 perry perry 14904 Sep 30 10:58 wishlist.dart
+
+./lib/routes/downloadComp:
+total 0
+drwxr-xr-x 1 perry perry  12 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 258 Sep 30 10:58 ..
+drwxr-xr-x 1 perry perry  74 Sep 30 10:58 comics
+
+./lib/routes/downloadComp/comics:
+total 8
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   12 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry    0 Sep 30 10:58 results.dart
+-rwxr-xr-x 1 perry perry 4769 Sep 30 10:58 series_download_view.dart
+
+./lib/routes/homeComp:
+total 48
+drwxr-xr-x 1 perry perry   154 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   258 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  9602 Sep 30 10:58 control_bars.dart
+-rwxr-xr-x 1 perry perry  3876 Sep 30 10:58 currently_reading.dart
+-rwxr-xr-x 1 perry perry 10369 Sep 30 10:58 dialogs.dart
+-rwxr-xr-x 1 perry perry 16234 Sep 30 10:58 series_view.dart
+-rwxr-xr-x 1 perry perry   464 Sep 30 10:58 utils.dart
+
+./lib/routes/settings_comp:
+total 4
+drwxr-xr-x 1 perry perry  30 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 258 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 548 Sep 30 10:58 user_cards.dart
+
+./lib/routes/studyRouteComp:
+total 64
+drwxr-xr-x 1 perry perry   122 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   258 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 17607 Sep 30 10:58 display.dart
+-rwxr-xr-x 1 perry perry  5770 Sep 30 10:58 forms.dart
+-rwxr-xr-x 1 perry perry  6402 Sep 30 10:58 pomodoro.dart
+-rwxr-xr-x 1 perry perry 16534 Sep 30 10:58 targets.dart
+-rwxr-xr-x 1 perry perry  8192 Sep 30 10:58 timetable.dart
+
+./lib/services:
+total 40
+drwxr-xr-x 1 perry perry   264 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   158 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry   356 Sep 30 10:58 audio_player.dart
+drwxr-xr-x 1 perry perry    12 Sep 30 10:58 auth
+-rwxr-xr-x 1 perry perry     0 Sep 30 10:58 backup_restore.dart
+-rwxr-xr-x 1 perry perry 20616 Sep 30 10:58 data_handler.dart
+drwxr-xr-x 1 perry perry   112 Sep 30 10:58 dbServices
+drwxr-xr-x 1 perry perry   138 Sep 30 10:58 download
+-rwxr-xr-x 1 perry perry  3064 Sep 30 10:58 drive_book_downloader.dart
+-rwxr-xr-x 1 perry perry  8010 Sep 30 10:58 notifications.dart
+drwxr-xr-x 1 perry perry    46 Sep 30 10:58 settings
+drwxr-xr-x 1 perry perry    70 Sep 30 10:58 study
+
+./lib/services/auth:
+total 0
+drwxr-xr-x 1 perry perry  12 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry 264 Sep 30 10:58 ..
+drwxr-xr-x 1 perry perry 106 Sep 30 10:58 google
+
+./lib/services/auth/google:
+total 32
+drwxr-xr-x 1 perry perry   106 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry    12 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  1366 Sep 30 10:58 abstract.dart
+-rwxr-xr-x 1 perry perry   237 Sep 30 10:58 auth_service.dart
+-rwxr-xr-x 1 perry perry 16620 Sep 30 10:58 desktop.dart
+-rwxr-xr-x 1 perry perry  2767 Sep 30 10:58 mobile.dart
+
+./lib/services/dbServices:
+total 32
+drwxr-xr-x 1 perry perry  112 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  264 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 9238 Sep 30 10:58 bookToDb.dart
+-rwxr-xr-x 1 perry perry 2835 Sep 30 10:58 notesToDB.dart
+-rwxr-xr-x 1 perry perry 5913 Sep 30 10:58 target.dart
+-rwxr-xr-x 1 perry perry 7768 Sep 30 10:58 timetableToDB.dart
+
+./lib/services/download:
+total 20
+drwxr-xr-x 1 perry perry  138 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  264 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 3765 Sep 30 10:58 downloader.dart
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 gutenberg
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 libgen
+-rwxr-xr-x 1 perry perry 8230 Sep 30 10:58 libgen.dart
+drwxr-xr-x 1 perry perry   80 Sep 30 10:58 manga
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 standardEbooks
+-rwxr-xr-x 1 perry perry 3302 Sep 30 10:58 steb.dart
+
+./lib/services/download/gutenberg:
+total 4
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  138 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1967 Sep 30 10:58 exported.dart
+drwxr-xr-x 1 perry perry   28 Sep 30 10:58 parsers
+
+./lib/services/download/gutenberg/parsers:
+total 8
+drwxr-xr-x 1 perry perry   28 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 7694 Sep 30 10:58 gutenberg.dart
+
+./lib/services/download/libgen:
+total 4
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  138 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1694 Sep 30 10:58 exported.dart
+drwxr-xr-x 1 perry perry   42 Sep 30 10:58 parsers
+
+./lib/services/download/libgen/parsers:
+total 28
+drwxr-xr-x 1 perry perry    42 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry    40 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  8218 Sep 30 10:58 files.dart
+-rwxr-xr-x 1 perry perry 13908 Sep 30 10:58 series.dart
+
+./lib/services/download/manga:
+total 8
+drwxr-xr-x 1 perry perry   80 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  138 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1608 Sep 30 10:58 exported.dart
+-rwxr-xr-x 1 perry perry 1515 Sep 30 10:58 manga.dart
+drwxr-xr-x 1 perry perry   76 Sep 30 10:58 parsers
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 services
+drwxr-xr-x 1 perry perry  126 Sep 30 10:58 ui
+
+./lib/services/download/manga/parsers:
+total 20
+drwxr-xr-x 1 perry perry    76 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry    80 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  3184 Sep 30 10:58 base.dart
+-rwxr-xr-x 1 perry perry  2493 Sep 30 10:58 registry.dart
+-rwxr-xr-x 1 perry perry 10091 Sep 30 10:58 weebcentral.dart
+
+./lib/services/download/manga/services:
+total 8
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   80 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 2481 Sep 30 10:58 cbz_service.dart
+-rwxr-xr-x 1 perry perry 3712 Sep 30 10:58 download_service.dart
+
+./lib/services/download/manga/ui:
+total 28
+drwxr-xr-x 1 perry perry  126 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   80 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 4945 Sep 30 10:58 app_state.dart
+-rwxr-xr-x 1 perry perry 3799 Sep 30 10:58 chapter_panel.dart
+-rwxr-xr-x 1 perry perry 2979 Sep 30 10:58 manga_card.dart
+-rwxr-xr-x 1 perry perry 8266 Sep 30 10:58 search_page.dart
+
+./lib/services/download/standardEbooks:
+total 4
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  138 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 2253 Sep 30 10:58 exported.dart
+drwxr-xr-x 1 perry perry   50 Sep 30 10:58 parsers
+
+./lib/services/download/standardEbooks/parsers:
+total 16
+drwxr-xr-x 1 perry perry   50 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   40 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 7004 Sep 30 10:58 collections.dart
+-rwxr-xr-x 1 perry perry 4406 Sep 30 10:58 opds.dart
+
+./lib/services/settings:
+total 4
+drwxr-xr-x 1 perry perry   46 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  264 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 2057 Sep 30 10:58 reader-preferences.dart
+
+./lib/services/study:
+total 12
+drwxr-xr-x 1 perry perry   70 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  264 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 4887 Sep 30 10:58 target_sync.dart
+-rwxr-xr-x 1 perry perry 3513 Sep 30 10:58 timetable_sync.dart
+
+./lib/state:
+total 60
+drwxr-xr-x 1 perry perry  404 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  158 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  409 Sep 30 10:58 connectivity_provider.dart
+-rwxr-xr-x 1 perry perry 4551 Sep 30 10:58 download_state.dart
+-rwxr-xr-x 1 perry perry 2072 Sep 30 10:58 global_settings.dart
+-rwxr-xr-x 1 perry perry 5022 Sep 30 10:58 google_auth.dart
+-rwxr-xr-x 1 perry perry 3963 Sep 30 10:58 library_state.dart
+-rwxr-xr-x 1 perry perry 1648 Sep 30 10:58 notes_state.dart
+-rwxr-xr-x 1 perry perry 4721 Sep 30 10:58 pomodoro_timer.dart
+-rwxr-xr-x 1 perry perry  242 Sep 30 10:58 prefs.dart
+-rwxr-xr-x 1 perry perry 2184 Sep 30 10:58 reader_state.dart
+-rwxr-xr-x 1 perry perry 1496 Sep 30 10:58 wishlist.dart
+-rwxr-xr-x 1 perry perry 6743 Sep 30 10:58 wishlist_download_state.dart
+
+./lib/tools:
+total 8
+drwxr-xr-x 1 perry perry   86 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  158 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 3553 Sep 30 10:58 ai_chat.dart
+drwxr-xr-x 1 perry perry   92 Sep 30 10:58 notes
+-rwxr-xr-x 1 perry perry 1626 Sep 30 10:58 secondary_reader_host.dart
+
+./lib/tools/notes:
+total 16
+drwxr-xr-x 1 perry perry   92 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   86 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 7082 Sep 30 10:58 notes.dart
+-rwxr-xr-x 1 perry perry 3474 Sep 30 10:58 notes_editor.dart
+-rwxr-xr-x 1 perry perry 1634 Sep 30 10:58 notes_renderer.dart
+
+./linux:
+total 12
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  366 Nov  7 15:32 ..
+-rwxr-xr-x 1 perry perry 4755 Sep 30 10:58 CMakeLists.txt
+drwxr-xr-x 1 perry perry  210 Sep 30 23:58 flutter
+-rwxr-xr-x 1 perry perry   18 Sep 30 10:58 .gitignore
+drwxr-xr-x 1 perry perry  108 Sep 30 10:58 runner
+
+./linux/flutter:
+total 16
+drwxr-xr-x 1 perry perry  210 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 2815 Sep 30 10:58 CMakeLists.txt
+drwxr-xr-x 1 perry perry  168 Sep 30 23:59 ephemeral
+-rwxr-xr-x 1 perry perry 2525 Sep 30 10:58 generated_plugin_registrant.cc
+-rwxr-xr-x 1 perry perry  303 Sep 30 10:58 generated_plugin_registrant.h
+-rwxr-xr-x 1 perry perry  923 Sep 30 10:58 generated_plugins.cmake
+
+./linux/flutter/ephemeral:
+total 43176
+drwxr-xr-x 1 perry perry      168 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry      210 Sep 30 23:58 ..
+drwxr-xr-x 1 perry perry      960 Sep 30 23:59 flutter_linux
+-rw-r--r-- 1 perry perry     1201 Oct 31 16:38 generated_config.cmake
+-rw-r--r-- 1 perry perry   864880 Oct 31 16:38 icudtl.dat
+-rw-r--r-- 1 perry perry 43339464 Oct 31 16:38 libflutter_linux_gtk.so
+drwxr-xr-x 1 perry perry      628 Sep 30 23:58 .plugin_symlinks
+
+./linux/flutter/ephemeral/flutter_linux:
+total 168
+drwxr-xr-x 1 perry perry   960 Sep 30 23:59 .
+drwxr-xr-x 1 perry perry   168 Sep 30 23:59 ..
+-rw-r--r-- 1 perry perry  2384 Oct 31 16:38 fl_application.h
+-rw-r--r-- 1 perry perry  7789 Oct 31 16:38 fl_basic_message_channel.h
+-rw-r--r-- 1 perry perry  1323 Oct 31 16:38 fl_binary_codec.h
+-rw-r--r-- 1 perry perry  8605 Oct 31 16:38 fl_binary_messenger.h
+-rw-r--r-- 1 perry perry  6665 Oct 31 16:38 fl_dart_project.h
+-rw-r--r-- 1 perry perry  1749 Oct 31 16:38 fl_engine.h
+-rw-r--r-- 1 perry perry  7234 Oct 31 16:38 fl_event_channel.h
+-rw-r--r-- 1 perry perry  3495 Oct 31 16:38 fl_json_message_codec.h
+-rw-r--r-- 1 perry perry  1310 Oct 31 16:38 fl_json_method_codec.h
+-rw-r--r-- 1 perry perry  5040 Oct 31 16:38 fl_message_codec.h
+-rw-r--r-- 1 perry perry  4109 Oct 31 16:38 fl_method_call.h
+-rw-r--r-- 1 perry perry  7341 Oct 31 16:38 fl_method_channel.h
+-rw-r--r-- 1 perry perry  5162 Oct 31 16:38 fl_method_codec.h
+-rw-r--r-- 1 perry perry  6838 Oct 31 16:38 fl_method_response.h
+-rw-r--r-- 1 perry perry  4055 Oct 31 16:38 fl_pixel_buffer_texture.h
+-rw-r--r-- 1 perry perry  2136 Oct 31 16:38 fl_plugin_registrar.h
+-rw-r--r-- 1 perry perry  1776 Oct 31 16:38 fl_plugin_registry.h
+-rw-r--r-- 1 perry perry  6988 Oct 31 16:38 fl_standard_message_codec.h
+-rw-r--r-- 1 perry perry  1721 Oct 31 16:38 fl_standard_method_codec.h
+-rw-r--r-- 1 perry perry  1316 Oct 31 16:38 fl_string_codec.h
+-rw-r--r-- 1 perry perry  3484 Oct 31 16:38 fl_texture_gl.h
+-rw-r--r-- 1 perry perry  1362 Oct 31 16:38 fl_texture.h
+-rw-r--r-- 1 perry perry  2933 Oct 31 16:38 fl_texture_registrar.h
+-rw-r--r-- 1 perry perry  1577 Oct 31 16:38 flutter_linux.h
+-rw-r--r-- 1 perry perry 21102 Oct 31 16:38 fl_value.h
+-rw-r--r-- 1 perry perry  2655 Oct 31 16:38 fl_view.h
+
+./linux/flutter/ephemeral/.plugin_symlinks:
+total 64
+drwxr-xr-x 1 perry perry 628 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry 168 Sep 30 23:59 ..
+lrwxrwxrwx 1 perry perry  63 Sep 30 23:58 audioplayers_linux -> /home/perry/.pub-cache/hosted/pub.dev/audioplayers_linux-4.3.0/
+lrwxrwxrwx 1 perry perry  62 Sep 30 23:58 charset_converter -> /home/perry/.pub-cache/hosted/pub.dev/charset_converter-2.4.0/
+lrwxrwxrwx 1 perry perry  67 Sep 30 23:58 desktop_webview_window -> /home/perry/.pub-cache/hosted/pub.dev/desktop_webview_window-0.3.0/
+lrwxrwxrwx 1 perry perry  58 Sep 30 23:58 file_picker -> /home/perry/.pub-cache/hosted/pub.dev/file_picker-10.3.10/
+lrwxrwxrwx 1 perry perry  78 Sep 30 23:58 flutter_keyboard_visibility_linux -> /home/perry/.pub-cache/hosted/pub.dev/flutter_keyboard_visibility_linux-1.0.0/
+lrwxrwxrwx 1 perry perry  78 Sep 30 23:58 flutter_local_notifications_linux -> /home/perry/.pub-cache/hosted/pub.dev/flutter_local_notifications_linux-8.0.1/
+lrwxrwxrwx 1 perry perry  73 Sep 30 23:58 flutter_secure_storage_linux -> /home/perry/.pub-cache/hosted/pub.dev/flutter_secure_storage_linux-3.0.1/
+lrwxrwxrwx 1 perry perry  63 Sep 30 23:58 flutter_web_auth_2 -> /home/perry/.pub-cache/hosted/pub.dev/flutter_web_auth_2-5.0.3/
+lrwxrwxrwx 1 perry perry  48 Sep 30 23:58 jni -> /home/perry/.pub-cache/hosted/pub.dev/jni-1.0.0/
+lrwxrwxrwx 1 perry perry  64 Sep 30 23:58 path_provider_linux -> /home/perry/.pub-cache/hosted/pub.dev/path_provider_linux-2.2.2/
+lrwxrwxrwx 1 perry perry  64 Sep 30 23:58 pdf_renderer_bridge -> /home/perry/.pub-cache/hosted/pub.dev/pdf_renderer_bridge-0.0.3/
+lrwxrwxrwx 1 perry perry  65 Sep 30 23:58 quill_native_bridge -> /home/perry/.pub-cache/hosted/pub.dev/quill_native_bridge-11.1.0/
+lrwxrwxrwx 1 perry perry  69 Sep 30 23:58 shared_preferences_linux -> /home/perry/.pub-cache/hosted/pub.dev/shared_preferences_linux-2.4.1/
+lrwxrwxrwx 1 perry perry  63 Sep 30 23:58 url_launcher_linux -> /home/perry/.pub-cache/hosted/pub.dev/url_launcher_linux-3.2.2/
+lrwxrwxrwx 1 perry perry  67 Sep 30 23:58 webview_all_linux -> /home/perry/Downloads/websites/ps_books/packages/webview_all_linux/
+lrwxrwxrwx 1 perry perry  60 Sep 30 23:58 window_to_front -> /home/perry/.pub-cache/hosted/pub.dev/window_to_front-0.0.4/
+
+./linux/runner:
+total 20
+drwxr-xr-x 1 perry perry  108 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry  974 Sep 30 10:58 CMakeLists.txt
+-rwxr-xr-x 1 perry perry  180 Sep 30 10:58 main.cc
+-rwxr-xr-x 1 perry perry 5857 Sep 30 10:58 my_application.cc
+-rwxr-xr-x 1 perry perry  451 Sep 30 10:58 my_application.h
+
+./test:
+total 28
+drwxr-xr-x 1 perry perry  248 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  366 Nov  7 15:32 ..
+-rwxr-xr-x 1 perry perry 3626 Sep 30 10:58 data_handler_test.dart
+-rwxr-xr-x 1 perry perry 2938 Sep 30 10:58 downloader_test.dart
+-rwxr-xr-x 1 perry perry 2994 Sep 30 10:58 library_item_test.dart
+-rwxr-xr-x 1 perry perry 2715 Sep 30 10:58 series_widget_test.dart
+-rwxr-xr-x 1 perry perry 4104 Sep 30 10:58 target_sync_test.dart
+-rwxr-xr-x 1 perry perry 1053 Sep 30 10:58 widget_test.dart
+
+./windows:
+total 12
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry  366 Nov  7 15:32 ..
+-rwxr-xr-x 1 perry perry 4152 Sep 30 10:58 CMakeLists.txt
+drwxr-xr-x 1 perry perry  210 Sep 30 23:58 flutter
+-rwxr-xr-x 1 perry perry  291 Sep 30 10:58 .gitignore
+drwxr-xr-x 1 perry perry  298 Sep 30 10:58 runner
+
+./windows/flutter:
+total 16
+drwxr-xr-x 1 perry perry  210 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 3742 Sep 30 10:58 CMakeLists.txt
+drwxr-xr-x 1 perry perry   32 Sep 30 23:58 ephemeral
+-rwxr-xr-x 1 perry perry 1755 Sep 30 10:58 generated_plugin_registrant.cc
+-rwxr-xr-x 1 perry perry  302 Sep 30 10:58 generated_plugin_registrant.h
+-rwxr-xr-x 1 perry perry  997 Sep 30 10:58 generated_plugins.cmake
+
+./windows/flutter/ephemeral:
+total 0
+drwxr-xr-x 1 perry perry  32 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry 210 Sep 30 23:58 ..
+drwxr-xr-x 1 perry perry 718 Sep 30 23:58 .plugin_symlinks
+
+./windows/flutter/ephemeral/.plugin_symlinks:
+total 68
+drwxr-xr-x 1 perry perry 718 Sep 30 23:58 .
+drwxr-xr-x 1 perry perry  32 Sep 30 23:58 ..
+lrwxrwxrwx 1 perry perry  65 Sep 30 23:58 audioplayers_windows -> /home/perry/.pub-cache/hosted/pub.dev/audioplayers_windows-4.4.1/
+lrwxrwxrwx 1 perry perry  62 Sep 30 23:58 charset_converter -> /home/perry/.pub-cache/hosted/pub.dev/charset_converter-2.4.0/
+lrwxrwxrwx 1 perry perry  67 Sep 30 23:58 desktop_webview_window -> /home/perry/.pub-cache/hosted/pub.dev/desktop_webview_window-0.3.0/
+lrwxrwxrwx 1 perry perry  58 Sep 30 23:58 file_picker -> /home/perry/.pub-cache/hosted/pub.dev/file_picker-10.3.10/
+lrwxrwxrwx 1 perry perry  68 Sep 30 23:58 file_selector_windows -> /home/perry/.pub-cache/hosted/pub.dev/file_selector_windows-0.9.3+5/
+lrwxrwxrwx 1 perry perry  80 Sep 30 23:58 flutter_keyboard_visibility_windows -> /home/perry/.pub-cache/hosted/pub.dev/flutter_keyboard_visibility_windows-1.0.0/
+lrwxrwxrwx 1 perry perry  80 Sep 30 23:58 flutter_local_notifications_windows -> /home/perry/.pub-cache/hosted/pub.dev/flutter_local_notifications_windows-3.1.1/
+lrwxrwxrwx 1 perry perry  75 Sep 30 23:58 flutter_secure_storage_windows -> /home/perry/.pub-cache/hosted/pub.dev/flutter_secure_storage_windows-4.1.0/
+lrwxrwxrwx 1 perry perry  63 Sep 30 23:58 flutter_web_auth_2 -> /home/perry/.pub-cache/hosted/pub.dev/flutter_web_auth_2-5.0.3/
+lrwxrwxrwx 1 perry perry  48 Sep 30 23:58 jni -> /home/perry/.pub-cache/hosted/pub.dev/jni-1.0.0/
+lrwxrwxrwx 1 perry perry  66 Sep 30 23:58 path_provider_windows -> /home/perry/.pub-cache/hosted/pub.dev/path_provider_windows-2.3.0/
+lrwxrwxrwx 1 perry perry  64 Sep 30 23:58 pdf_renderer_bridge -> /home/perry/.pub-cache/hosted/pub.dev/pdf_renderer_bridge-0.0.3/
+lrwxrwxrwx 1 perry perry  72 Sep 30 23:58 quill_native_bridge_windows -> /home/perry/.pub-cache/hosted/pub.dev/quill_native_bridge_windows-0.0.2/
+lrwxrwxrwx 1 perry perry  71 Sep 30 23:58 shared_preferences_windows -> /home/perry/.pub-cache/hosted/pub.dev/shared_preferences_windows-2.4.1/
+lrwxrwxrwx 1 perry perry  65 Sep 30 23:58 url_launcher_windows -> /home/perry/.pub-cache/hosted/pub.dev/url_launcher_windows-3.1.5/
+lrwxrwxrwx 1 perry perry  69 Sep 30 23:58 webview_all_windows -> /home/perry/Downloads/websites/ps_books/packages/webview_all_windows/
+lrwxrwxrwx 1 perry perry  60 Sep 30 23:58 window_to_front -> /home/perry/.pub-cache/hosted/pub.dev/window_to_front-0.0.4/
+
+./windows/runner:
+total 52
+drwxr-xr-x 1 perry perry  298 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   74 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 1796 Sep 30 10:58 CMakeLists.txt
+-rwxr-xr-x 1 perry perry 2122 Sep 30 10:58 flutter_window.cpp
+-rwxr-xr-x 1 perry perry  928 Sep 30 10:58 flutter_window.h
+-rwxr-xr-x 1 perry perry 1261 Sep 30 10:58 main.cpp
+-rwxr-xr-x 1 perry perry  432 Sep 30 10:58 resource.h
+drwxr-xr-x 1 perry perry   24 Sep 30 10:58 resources
+-rwxr-xr-x 1 perry perry  602 Sep 30 10:58 runner.exe.manifest
+-rwxr-xr-x 1 perry perry 3029 Sep 30 10:58 Runner.rc
+-rwxr-xr-x 1 perry perry 1797 Sep 30 10:58 utils.cpp
+-rwxr-xr-x 1 perry perry  672 Sep 30 10:58 utils.h
+-rwxr-xr-x 1 perry perry 8534 Sep 30 10:58 win32_window.cpp
+-rwxr-xr-x 1 perry perry 3522 Sep 30 10:58 win32_window.h
+
+./windows/runner/resources:
+total 36
+drwxr-xr-x 1 perry perry    24 Sep 30 10:58 .
+drwxr-xr-x 1 perry perry   298 Sep 30 10:58 ..
+-rwxr-xr-x 1 perry perry 33772 Sep 30 10:58 app_icon.ico

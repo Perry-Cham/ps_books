@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ps_books/models/comic_book_model.dart';
-import 'package:ps_books/models/downloader_models.dart';
-import 'package:ps_books/services/download/downloader.dart';
-import 'package:ps_books/services/download/libgen/exported.dart' as libgen;
-import 'package:ps_books/services/download/standardEbooks/exported.dart' as steb;
-import 'package:ps_books/services/download/manga/exported.dart' as manga;
+import 'package:ps_books/features/downloads/models/comic_book_model.dart';
+import 'package:ps_books/features/downloads/models/downloader_models.dart';
+import 'package:ps_books/features/downloads/services/downloader.dart';
+import 'package:ps_books/features/downloads/services/libgen/exported.dart' as libgen;
+import 'package:ps_books/features/downloads/services/standardEbooks/exported.dart' as steb;
+import 'package:ps_books/features/downloads/services/manga/exported.dart' as manga;
 
 void main() {
   group('SeriesCapable interface', () {

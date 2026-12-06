@@ -28,4 +28,5 @@ class DocxViewer {
 }
 
 window.docxViewer = new DocxViewer();
+console.log("js executing")
 window.docxViewer.loadDocx("/get_file");

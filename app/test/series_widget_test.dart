@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ps_books/dbs/database.dart';
-import 'package:ps_books/models/comic_book_model.dart';
-import 'package:ps_books/routes/homeComp/series_view.dart';
-import 'package:ps_books/routes/downloadComp/comics/series_download_view.dart';
+import 'package:ps_books/core/database/database.dart';
+import 'package:ps_books/features/downloads/models/comic_book_model.dart';
+import 'package:ps_books/features/library/components/series_view.dart';
+import 'package:ps_books/features/downloads/components/series_download_view.dart';
 
 void main() {
   group('SeriesViewHome', () {

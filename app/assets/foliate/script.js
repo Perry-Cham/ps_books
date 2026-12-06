@@ -133,7 +133,7 @@ class MobiReader {
 
         this.view.addEventListener('load', this.#onLoad.bind(this));
         this.view.addEventListener('relocate', this.#onRelocate.bind(this));
-this.view.goTo("epubcfi(/6/2!/4,/2,/4/20/58/1:12)");
+
         book.transformTarget?.addEventListener('data', ({ detail }) => {
             detail.data = Promise.resolve(detail.data).catch(e => {
                 console.error(new Error(`Failed to load ${detail.name}`, { cause: e }));
@@ -209,15 +209,8 @@ this.view.goTo("epubcfi(/6/2!/4,/2,/4/20/58/1:12)");
             });
         }
 
-        try {
-            const res = await fetch('/get_position');
-            const { cfi } = await res.json();
-            if (cfi) {
-                await this.view.goTo(cfi);
-            }
-        } catch (e) {
-            console.error('Failed to restore position:', e);
-        }
+        //Test to examine why the reader isn't switching to the given position 
+        this.view.goTo("epubcfi(/6/16!/4,/2[filepos0000050494],/4/2/10/3:92)");
     }
 
     #handleKeydown(event) {

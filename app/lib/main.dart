@@ -1,23 +1,24 @@
 import 'package:flutter/material.dart';
 import 'package:pdfrx/pdfrx.dart' as pdf;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:ps_books/features/notes/screens/notes_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:go_router/go_router.dart';
 import 'package:katbook_epub_reader/katbook_epub_reader.dart';
 import 'package:workmanager/workmanager.dart';
 import 'dart:io';
 
-import 'package:ps_books/services/notifications.dart';
-import 'package:ps_books/services/study/target_sync.dart' as target_sync;
-import 'routes/home.dart';
-import 'routes/study.dart';
-import 'package:ps_books/routes/download.dart';
-import 'package:ps_books/routes/settings.dart' as settings_route;
-import 'package:ps_books/routes/bookshelf.dart';
-import 'package:ps_books/routes/login.dart';
+import 'package:ps_books/core/notifications/notifications.dart';
+import 'package:ps_books/features/study/services/target_sync.dart' as target_sync;
+import './features/library/screens/home.dart';
+import './features/study/screens/study.dart';
+import 'package:ps_books/features/downloads/screens/download.dart';
+import 'package:ps_books/core/settings/settings.dart' as settings_route;
+import 'package:ps_books/features/library/screens/bookshelf.dart';
+import 'package:ps_books/core/auth/login.dart';
 import './layout.dart';
 
-import 'package:ps_books/state/global_settings.dart';
+import 'package:ps_books/core/settings/global_settings.dart';
 
 
 void main() async {
@@ -74,6 +75,7 @@ class _MyAppState extends ConsumerState<MyApp> {
           GoRoute(path: '/', builder: (context, state) => HomePage()),
           GoRoute(path: '/bookshelf', builder: (context, state) => Bookshelf()),
           GoRoute(path: '/goals', builder: (context, state) => StudyPage()),
+          GoRoute(path: '/notes', builder: (context, state) => NotesScreen()),
           GoRoute(
             path: '/download',
             builder: (context, state) {

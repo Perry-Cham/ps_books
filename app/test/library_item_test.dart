@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ps_books/dbs/database.dart';
-import 'package:ps_books/models/library_item.dart';
+import 'package:ps_books/core/database/database.dart';
+import 'package:ps_books/features/library/models/library_item.dart';
 
 void main() {
   group('LibraryItem', () {
