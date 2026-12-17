@@ -13,15 +13,18 @@ workspace:
   - packages/dart_pdf_reader
   - packages/katbook_epub_reader
   - packages/comic_reader
-  - packages/kindle_unpack
   - packages/unrar
-  - packages/webview_all
-  - packages/webview_all_linux
-  - packages/webview_all_ohos
-  - packages/webview_all_web
-  - packages/webview_all_windows
   - packages/flutter_gen_ai_chat_ui
   - packages/flutter_download_manager
+  - packages/flutter_inappwebview/flutter_inappwebview
+  - packages/flutter_inappwebview/flutter_inappwebview_android
+  - packages/flutter_inappwebview/flutter_inappwebview_ios
+  - packages/flutter_inappwebview/flutter_inappwebview_linux
+  - packages/flutter_inappwebview/flutter_inappwebview_macos
+  - packages/flutter_inappwebview/flutter_inappwebview_platform_interface
+  - packages/flutter_inappwebview/flutter_inappwebview_web
+  - packages/flutter_inappwebview/flutter_inappwebview_windows
+  - packages/desktop_webview_window
 
 dependency_overrides:
   flutter_lints: ^6.0.0

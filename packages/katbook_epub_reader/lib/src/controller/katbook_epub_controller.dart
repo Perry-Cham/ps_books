@@ -38,9 +38,9 @@ class KatbookEpubController extends ChangeNotifier {
   String? get author => _book?.author;
   Map<String, Uint8List> get imageData => _imageData;
   EpubCssParser? get cssParser => _cssParser;
+  void Function(int index)? chapterJumpFromWidget;
 
-  // Custom
-dynamic _reader;
+
 
 // Get the primary key of KatBookEpubReaderStateto control the widget from the controller
 
@@ -120,7 +120,7 @@ dynamic _reader;
     if (chapterJumpFromWidget != null) {
       chapterJumpFromWidget!(index);
     }
-    notifyListeners();
+  //  notifyListeners();
   }
 
   /// Jump to a chapter.

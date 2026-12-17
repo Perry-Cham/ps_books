@@ -1,8 +1,8 @@
 #!/bin/sh
 # This is a generated file; do not edit or check into version control.
-export "FLUTTER_ROOT=/opt/flutter"
-export "FLUTTER_APPLICATION_PATH=/home/perry/windows/Users/Perry/Pictures/Websites/comic_reader-0.4.0/example"
-export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=/home/perry/windows/Users/Perry/Pictures/Websites/comic_reader-0.4.0/example/macos/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+export "FLUTTER_ROOT=/home/perry/.cache/flutter_sdk"
+export "FLUTTER_APPLICATION_PATH=/home/perry/Downloads/websites/ps_books/packages/comic_reader/example"
+export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=/home/perry/Downloads/websites/ps_books/packages/comic_reader/example/macos/Flutter/ephemeral/Packages/.packages/FlutterFramework"
 export "COCOAPODS_PARALLEL_CODE_SIGN=true"
 export "FLUTTER_BUILD_DIR=build"
 export "FLUTTER_BUILD_NAME=1.0.0"

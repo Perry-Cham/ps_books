@@ -6,7 +6,7 @@ import '../models/reading_mode.dart';
 ///
 /// The skeleton is the epub.js-style shell: it owns the reader state (current
 /// chapter + element), gives every block element of every injected chapter a
-/// `data-elem-index`, tracks visibility with `IntersectionObserver`s, and
+/// `data-elem-index`, tracks visibility with an IntersectionObserver, and
 /// talks to Dart over two channels:
 ///
 /// * JS → Dart: `window.flutter_inappwebview.callHandler('readerHost', type, payload)`
@@ -14,9 +14,25 @@ import '../models/reading_mode.dart';
 /// * Dart → JS: `window.readerApi.setTheme/setMode/setFontSize/goto/getPosition`
 ///   invoked via `evaluateJavascript` from the [ReaderController].
 ///
-/// The section fragments themselves are fetched from the book server's
-/// `/get_chapter/<n>`, `/get_next_chapter/<n>` and `/get_previous_chapter/<n>`
-/// routes, so chapter flow never marshals HTML strings over the bridge.
+/// Chapter flow — lazy loading, prefetching and virtualization — works like
+/// this:
+///
+/// * The DOM is an ordered sequence of `.reader-chapter` wrappers and
+///   `.reader-spacer` stand-ins, always in book order. A spacer holds the
+///   *measured height* of a chapter that was unloaded, so pruning never
+///   changes the scroll geometry and needs no scrollTop compensation in
+///   either direction.
+/// * Loading is driven by `checkEdges()`, which re-reads the real scroll
+///   geometry after every scroll tick and after every mount/prune. It is
+///   stateless and self-healing: a prefetch that was dropped or pruned is
+///   simply re-triggered on the next tick, unlike one-shot
+///   IntersectionObserver transitions which can silently never fire again.
+/// * The chapters immediately before/after the reading position are always
+///   kept mounted, so scrolling in either direction never hits a dead end.
+///
+/// Fragments are fetched from the book server's `/get_chapter/<n>` route only
+/// (`/get_next_chapter/<n>` and `/get_previous_chapter/<n>` are no longer
+/// used and may be removed from the server).
 String buildSkeletonHtml({
   required Uri baseUrl,
   required List<String> cssPaths,
@@ -66,6 +82,14 @@ const String _skeletonTemplate = r'''
   <base href="__READER_BASE__" />
   __READER_CSS_LINKS__
   <style id="reader-theme">:root { __READER_THEME_VARS__ }</style>
+  <style id="reader-shell">
+    /* The skeleton compensates insertions above the reading position itself
+       (scrollTop adjustment right after the DOM change). The engine's native
+       scroll anchoring must stay out of the way or the two adjustments stack
+       into a double jump. WKWebView has no scroll anchoring at all, so
+       disabling it is also the only deterministic behaviour across platforms. */
+    #reader-viewport { overflow-anchor: none; }
+  </style>
 </head>
 <body>
   <div id="reader-viewport">
@@ -77,7 +101,28 @@ const String _skeletonTemplate = r'''
   'use strict';
 
   var cfg = window.__READER_CONFIG__ || {};
-  var PARA_MARGIN = 20;              // the "about 20 paragraphs" margin
+
+  // ---------------------------------------------------------------------------
+  // Lazy chapter flow
+  //
+  // The DOM is an ordered sequence of .reader-chapter wrappers and
+  // .reader-spacer stand-ins, always in book order. A chapter is "loaded"
+  // while its wrapper is mounted; unloading a far-away wrapper replaces it
+  // with a spacer of the same measured height, so pruning never moves the
+  // layout and never needs scroll compensation, in either direction.
+  //
+  // Loading is driven by checkEdges(), re-run after every scroll tick and
+  // after every mount/prune. Because it re-reads the real geometry each time
+  // instead of waiting for one-shot IntersectionObserver transitions, a
+  // dropped or pruned prefetch heals itself on the next tick. This replaces
+  // the sentinel system entirely: sentinels fire once per transition, so a
+  // chapter that gets pruned while its trigger is still inside the observer
+  // margin deadlocks the chain forever.
+  // ---------------------------------------------------------------------------
+
+  var NEXT_MARGIN = 1400;   // px from the bottom at which the next chapter loads
+  var PREV_MARGIN = 900;    // px from the top at which the previous chapter loads
+  var CHAIN_BUDGET = 8;     // max chained auto-loads between user scrolls
   var BLOCK_SEL = 'p,h1,h2,h3,h4,h5,h6,li,blockquote,pre,img,figure,table,hr,div,section,article,aside,header,footer';
 
   var viewport = document.getElementById('reader-viewport');
@@ -88,16 +133,20 @@ const String _skeletonTemplate = r'''
     chapterElement: cfg.startElement || 0,
     mode: cfg.mode === 'page' ? 'page' : 'scroll',
     total: cfg.totalChapters || 0,
-    loaded: {},          // chapter idx -> true (wrapper present in DOM)
-    fetching: {},        // guard key -> true
-    noNext: false,       // end of book reached
-    noPrev: false,       // start of book reached (previous inactive)
-    counts: {},          // chapter idx -> leaf element count
-    elements: {},        // chapter idx -> [leaf elements]
-    visibleFlags: {},    // chapter idx -> { elementIdx -> bool }
+    loaded: {},        // idx -> true while the real wrapper is in the DOM
+    spacers: {},       // idx -> spacer element standing in for a pruned chapter
+    fetching: {},      // 'c<idx>' -> true while its fragment is in flight
+    failed: {},        // idx -> true when the server returned no fragment
+    counts: {},        // idx -> leaf element count
+    elements: {},      // idx -> [leaf elements]
+    visibleFlags: {},  // idx -> { elementIdx -> bool }
     pendingJump: null,
-    gen: 0               // fetch generation; bumped by jumps to drop stale fetches
+    gen: 0,            // bumped by jumps; stale fetches are dropped
+    chainBudget: CHAIN_BUDGET
   };
+
+  var scrollDir = 0;     // 1 = scrolling down, -1 = up, 0 = unknown
+  var lastScrollTop = 0;
 
   // -------------------------------------------------------------------------
   // Bridge
@@ -187,18 +236,6 @@ const String _skeletonTemplate = r'''
     recomputeFocus();
   }
 
-  function visibilityRange(idx) {
-    var flags = state.visibleFlags[idx] || {};
-    var min = -1, max = -1;
-    for (var k in flags) {
-      if (!flags[k]) continue;
-      var elIdx = parseInt(k, 10);
-      if (min === -1 || elIdx < min) min = elIdx;
-      if (elIdx > max) max = elIdx;
-    }
-    return { min: min, max: max };
-  }
-
   // The reader position lives in state: (chapter, element) of the topmost
   // visible block element in document order.
   function recomputeFocus() {
@@ -229,61 +266,12 @@ const String _skeletonTemplate = r'''
   });
 
   // -------------------------------------------------------------------------
-  // Sentinels — the dummy elements ~20 paragraphs from each chapter edge
+  // Chapter lifecycle: fetch → mount → measure → virtualize
   // -------------------------------------------------------------------------
 
-  function addSentinels(wrapper, els, idx) {
-    var prev = document.createElement('div');
-    prev.className = 'reader-sentinel';
-    prev.dataset.sentinel = 'prev';
-    prev.dataset.chapter = String(idx);
-    var next = document.createElement('div');
-    next.className = 'reader-sentinel';
-    next.dataset.sentinel = 'next';
-    next.dataset.chapter = String(idx);
-
-    if (els.length > PARA_MARGIN) {
-      // 20 paragraphs away from the start of the chapter.
-      els[PARA_MARGIN].parentNode.insertBefore(prev, els[PARA_MARGIN].nextSibling);
-    } else if (els.length > 0) {
-      els[els.length - 1].parentNode.insertBefore(prev, els[els.length - 1].nextSibling);
-    } else {
-      wrapper.appendChild(prev);
-    }
-
-    if (els.length > PARA_MARGIN) {
-      // 20 paragraphs away from the end of the chapter.
-      els[els.length - PARA_MARGIN].parentNode.insertBefore(next, els[els.length - PARA_MARGIN]);
-    } else if (els.length > 0) {
-      els[0].parentNode.insertBefore(next, els[0]);
-    } else {
-      wrapper.appendChild(next);
-    }
-
-    sentinelObserver.observe(prev);
-    sentinelObserver.observe(next);
+  function chapterWrapper(idx) {
+    return content.querySelector('.reader-chapter[data-chapter-index="' + idx + '"]');
   }
-
-  function onSentinel(entries) {
-    for (var i = 0; i < entries.length; i++) {
-      var e = entries[i];
-      if (!e.isIntersecting) continue;
-      var el = e.target;
-      var chapter = parseInt(el.dataset.chapter || '0', 10);
-      if (el.dataset.sentinel === 'next') fetchNext(chapter);
-      else fetchPrev(chapter);
-    }
-  }
-
-  var sentinelObserver = new IntersectionObserver(onSentinel, {
-    root: viewport,
-    rootMargin: '240px 0px',
-    threshold: 0
-  });
-
-  // -------------------------------------------------------------------------
-  // Chapter lifecycle: fetch → inject → index → prune
-  // -------------------------------------------------------------------------
 
   function createChapter(idx, html) {
     var wrapper = document.createElement('div');
@@ -296,7 +284,6 @@ const String _skeletonTemplate = r'''
     }
     state.elements[idx] = els;
     state.counts[idx] = els.length;
-    addSentinels(wrapper, els, idx);
     return wrapper;
   }
 
@@ -306,55 +293,128 @@ const String _skeletonTemplate = r'''
     for (var i = 0; i < els.length; i++) elementObserver.observe(els[i]);
   }
 
-  function appendChapter(idx, html) {
-    if (state.loaded[idx]) return;
-    var wrapper = createChapter(idx, html);
-    content.appendChild(wrapper);
-    registerChapter(wrapper, idx);
+  function slotIndexOf(el) {
+    var v = parseInt(el.dataset.chapterIndex, 10);
+    return isNaN(v) ? -1 : v;
   }
 
-  function prependChapter(idx, html) {
-    if (state.loaded[idx]) return;
-    var before = viewport.scrollHeight;
-    var wrapper = createChapter(idx, html);
-    var first = content.querySelector('.reader-chapter');
-    if (first) content.insertBefore(wrapper, first);
-    else content.appendChild(wrapper);
-    // Keep the visual position stable while content is added above.
-    viewport.scrollTop += viewport.scrollHeight - before;
-    registerChapter(wrapper, idx);
+  // Inserts a wrapper (or spacer) so that the children of #reader-content
+  // stay in strict book order. Spacers occupy their chapter's slot too.
+  function insertAtSlot(idx, el) {
+    var kids = content.children;
+    for (var i = 0; i < kids.length; i++) {
+      var k = slotIndexOf(kids[i]);
+      if (k !== -1 && k > idx) {
+        content.insertBefore(el, kids[i]);
+        return;
+      }
+    }
+    content.appendChild(el);
   }
 
-  function deleteChapter(idx, quiet) {
+  function firstSlotIndex() {
+    var m = -1;
+    var kids = content.children;
+    for (var i = 0; i < kids.length; i++) {
+      var v = slotIndexOf(kids[i]);
+      if (v !== -1 && (m === -1 || v < m)) m = v;
+    }
+    return m;
+  }
+
+  function lastSlotIndex() {
+    var m = -1;
+    var kids = content.children;
+    for (var i = 0; i < kids.length; i++) {
+      var v = slotIndexOf(kids[i]);
+      if (v !== -1 && v > m) m = v;
+    }
+    return m;
+  }
+
+  function loadChapter(idx) {
+    if (idx < 0 || idx >= state.total) return Promise.resolve(null);
+    if (state.failed[idx]) return Promise.resolve(null);
+    if (state.loaded[idx]) return Promise.resolve(chapterWrapper(idx));
+    if (state.fetching['c' + idx]) return Promise.resolve(null);
+    var gen = state.gen;
+    state.fetching['c' + idx] = true;
+    return fetch('/get_chapter/' + idx)
+      .then(function (res) { return res.text(); })
+      .then(function (html) {
+        delete state.fetching['c' + idx];
+        if (gen !== state.gen) {
+          // Stale generation — but if this fetch is the one a pending jump is
+          // waiting for, retry it once with the fresh generation.
+          if (state.pendingJump && state.pendingJump.chapter === idx) {
+            loadChapter(idx);
+          }
+          return null;
+        }
+        if (!html || !html.trim()) {
+          state.failed[idx] = true;
+          if (state.pendingJump && state.pendingJump.chapter === idx) {
+            state.pendingJump = null;
+          }
+          return null;
+        }
+        return mountChapter(idx, html);
+      })
+      .catch(function () {
+        delete state.fetching['c' + idx];
+        return null;
+      });
+  }
+
+  function mountChapter(idx, html) {
+    var wrapper = createChapter(idx, html);
+    var spacer = state.spacers[idx] || null;
+    var spacerH = spacer ? spacer.getBoundingClientRect().height : 0;
+    insertAtSlot(idx, wrapper);
+    if (spacer && spacer.parentNode) spacer.parentNode.removeChild(spacer);
+    if (spacer) delete state.spacers[idx];
+    registerChapter(wrapper, idx);
+    // Content appearing above the reading position shifts everything down;
+    // absorb the delta synchronously so the text under the user's eyes does
+    // not move. (Native scroll anchoring is disabled for #reader-viewport.)
+    if (state.mode === 'scroll' && idx < state.chapter) {
+      var delta = wrapper.getBoundingClientRect().height - spacerH;
+      if (delta) viewport.scrollTop += delta;
+    }
+    applyPendingJump();
+    scheduleCheck();
+    return wrapper;
+  }
+
+  function unmountChapter(idx, keepGeometry) {
     if (!state.loaded[idx]) return;
     state.loaded[idx] = false;
-    var wrapper = content.querySelector('.reader-chapter[data-chapter-index="' + idx + '"]');
+    var wrapper = chapterWrapper(idx);
     if (!wrapper) return;
-    var shiftsScroll = !quiet && idx < state.chapter;
-    var h = shiftsScroll ? wrapper.offsetHeight : 0;
     var els = state.elements[idx] || [];
     for (var i = 0; i < els.length; i++) elementObserver.unobserve(els[i]);
-    var sentinels = wrapper.querySelectorAll('.reader-sentinel');
-    for (var j = 0; j < sentinels.length; j++) sentinelObserver.unobserve(sentinels[j]);
+    if (keepGeometry) {
+      // Same-height spacer: the layout does not move at all, so no scroll
+      // compensation is needed and pruning is safe in both directions.
+      var spacer = document.createElement('div');
+      spacer.className = 'reader-spacer';
+      spacer.style.height = wrapper.getBoundingClientRect().height + 'px';
+      spacer.dataset.chapterIndex = String(idx);
+      if (wrapper.parentNode) content.insertBefore(spacer, wrapper);
+      else content.appendChild(spacer);
+      state.spacers[idx] = spacer;
+    }
     if (wrapper.parentNode) wrapper.parentNode.removeChild(wrapper);
     delete state.elements[idx];
     delete state.counts[idx];
     delete state.visibleFlags[idx];
-    if (shiftsScroll) viewport.scrollTop -= h;
-  }
-
-  function purgeAll() {
-    var idxs = Object.keys(state.loaded);
-    for (var i = 0; i < idxs.length; i++) {
-      deleteChapter(parseInt(idxs[i], 10), true);
-    }
   }
 
   function purgeExcept(keep) {
     var idxs = Object.keys(state.loaded);
     for (var i = 0; i < idxs.length; i++) {
       var idx = parseInt(idxs[i], 10);
-      if (idx !== keep) deleteChapter(idx, true);
+      if (idx !== keep) unmountChapter(idx, false);
     }
   }
 
@@ -364,71 +424,69 @@ const String _skeletonTemplate = r'''
     return r.bottom <= vr.top + 1 || r.top >= vr.bottom - 1;
   }
 
-  // Spec: once the previous chapter scrolls out of view it is deleted ~20
-  // paragraphs into the new one — and symmetrically when scrolling up.
-  function pruneChapters() {
+  function pruneFar() {
+    if (state.mode !== 'scroll') return;
     var focus = state.chapter;
     var idxs = Object.keys(state.loaded);
     for (var i = 0; i < idxs.length; i++) {
       var idx = parseInt(idxs[i], 10);
       if (idx === focus) continue;
-      var wrapper = content.querySelector('.reader-chapter[data-chapter-index="' + idx + '"]');
+      // The immediate neighbours always stay mounted so that scrolling in
+      // either direction never runs into a dead end with nothing to load.
+      if (Math.abs(idx - focus) < 2) continue;
+      var wrapper = chapterWrapper(idx);
       if (!wrapper || !isOutOfView(wrapper)) continue;
-      if (idx < focus) {
-        if (state.chapterElement >= PARA_MARGIN || focus - idx >= 2) {
-          deleteChapter(idx, false);
-        }
-      } else {
-        var v = visibilityRange(focus);
-        var count = state.counts[focus] || 0;
-        var intoFromEnd = v.max >= 0 ? count - v.max : 0;
-        if (intoFromEnd >= PARA_MARGIN || idx - focus >= 2) {
-          deleteChapter(idx, false);
-        }
-      }
+      unmountChapter(idx, true);
     }
   }
 
   // -------------------------------------------------------------------------
-  // Continuous scrolling — the get_next_chapter / get_previous_chapter flow
+  // Edge checks — the self-healing replacement for the sentinel system
   // -------------------------------------------------------------------------
 
-  function fetchNext(fromChapter) {
-    if (state.mode !== 'scroll') return;
-    var target = fromChapter + 1;
-    if (target < 0 || target >= state.total) { state.noNext = true; return; }
-    if (state.loaded[target] || state.fetching['n' + target]) return;
-    var gen = state.gen;
-    state.fetching['n' + target] = true;
-    fetch('/get_next_chapter/' + fromChapter)
-      .then(function (res) { return res.text(); })
-      .then(function (html) {
-        delete state.fetching['n' + target];
-        if (gen !== state.gen) return;
-        if (!html || !html.trim()) { state.noNext = true; return; }
-        appendChapter(target, html);
-        pruneChapters();
-      })
-      .catch(function () { delete state.fetching['n' + target]; });
+  function nearBottom() {
+    return viewport.scrollTop + viewport.clientHeight >=
+        viewport.scrollHeight - NEXT_MARGIN;
   }
 
-  function fetchPrev(fromChapter) {
+  function nearTop() {
+    return viewport.scrollTop <= PREV_MARGIN;
+  }
+
+  function tryLoad(idx) {
+    if (idx < 0 || idx >= state.total) return false;
+    if (state.loaded[idx] || state.failed[idx] || state.fetching['c' + idx]) return false;
+    loadChapter(idx);
+    return true;
+  }
+
+  function checkEdges() {
     if (state.mode !== 'scroll') return;
-    if (fromChapter <= 0) { state.noPrev = true; return; } // first section: inactive
-    var target = fromChapter - 1;
-    if (state.loaded[target] || state.fetching['p' + target]) return;
-    var gen = state.gen;
-    state.fetching['p' + target] = true;
-    fetch('/get_previous_chapter/' + fromChapter)
-      .then(function (res) { return res.text(); })
-      .then(function (html) {
-        delete state.fetching['p' + target];
-        if (gen !== state.gen) return;
-        if (!html || !html.trim()) { state.noPrev = true; return; }
-        prependChapter(target, html);
-        pruneChapters();
-      })
-      .catch(function () { delete state.fetching['p' + target]; });
+    if (lastSlotIndex() < 0) return;
+    // Always keep the immediate neighbours of the reading position warm.
+    // This also restores a spacer the moment the focus moves next to it.
+    tryLoad(state.chapter - 1);
+    tryLoad(state.chapter + 1);
+    // Chain further out on real geometry, in the direction the user reads.
+    // The chain target is the slot AFTER the last existing one (wrapper or
+    // spacer): a just-measured spacer already contributes its height to
+    // scrollHeight, so the margin check makes progress and terminates.
+    if (scrollDir >= 0 && nearBottom() && state.chainBudget > 0) {
+      if (tryLoad(lastSlotIndex() + 1)) state.chainBudget--;
+    }
+    if (scrollDir <= 0 && nearTop() && state.chainBudget > 0) {
+      if (tryLoad(firstSlotIndex() - 1)) state.chainBudget--;
+    }
+    pruneFar();
+  }
+
+  var checkTimer = null;
+  function scheduleCheck() {
+    if (checkTimer) return;
+    checkTimer = setTimeout(function () {
+      checkTimer = null;
+      checkEdges();
+    }, 16);
   }
 
   // -------------------------------------------------------------------------
@@ -451,25 +509,21 @@ const String _skeletonTemplate = r'''
 
   function jumpTo(target, element, anchor) {
     if (target < 0 || target >= state.total) return;
+    state.pendingJump = { chapter: target, element: element, anchor: anchor || null };
+    state.chainBudget = 0;
+    // Bump the generation to drop in-flight prefetches — but not when the
+    // fetch that would satisfy this very jump is already in flight.
+    if (!state.fetching['c' + target]) state.gen++;
+    if (state.mode === 'page') {
+      // Page mode paginates exactly one chapter at a time.
+      purgeExcept(target);
+    }
     if (state.loaded[target]) {
-      state.gen++;
-      applyJump(target, element, anchor);
+      applyPendingJump();
+      scheduleCheck();
       return;
     }
-    var gen = ++state.gen;
-    state.pendingJump = { chapter: target, element: element, anchor: anchor || null };
-    purgeAll();
-    state.fetching['j' + target] = true;
-    fetch('/get_chapter/' + target)
-      .then(function (res) { return res.text(); })
-      .then(function (html) {
-        delete state.fetching['j' + target];
-        if (gen !== state.gen) return;
-        if (!html || !html.trim()) return;
-        appendChapter(target, html);
-        applyPendingJump();
-      })
-      .catch(function () { delete state.fetching['j' + target]; });
+    loadChapter(target);   // mountChapter applies the pending jump when ready
   }
 
   function applyPendingJump() {
@@ -480,8 +534,6 @@ const String _skeletonTemplate = r'''
   }
 
   function applyJump(target, element, anchor) {
-    state.noNext = target >= state.total - 1;
-    state.noPrev = target <= 0;
     state.chapter = target;
     state.chapterElement = (element !== null && element !== undefined && element >= 0) ? element : 0;
 
@@ -564,8 +616,6 @@ const String _skeletonTemplate = r'''
   function goRelativeChapter(delta) {
     var target = state.chapter + delta;
     if (target < 0 || target >= state.total) return;
-    if (delta > 0 && state.noNext) return;
-    if (delta < 0 && state.noPrev) return;
     jumpTo(target, delta > 0 ? 0 : -1, null);
   }
 
@@ -598,9 +648,11 @@ const String _skeletonTemplate = r'''
       else viewport.scrollLeft = 0;
       snapAssist();
     } else {
+      state.chainBudget = CHAIN_BUDGET;
       var el2 = elementByIndex(state.chapter, state.chapterElement);
       if (el2) scrollElementIntoView(el2);
       else viewport.scrollTop = 0;
+      scheduleCheck();
     }
     postPosition(true);
   }
@@ -609,6 +661,10 @@ const String _skeletonTemplate = r'''
     var v = typeof px === 'number' ? px : parseFloat(px);
     if (!v || !isFinite(v) || v < 8 || v > 40) return;
     document.documentElement.style.setProperty('--reader-font-size', v + 'px');
+    // Spacer heights were measured at the old size; re-warm the neighbours so
+    // the standing geometry gets re-measured where it matters.
+    state.chainBudget = CHAIN_BUDGET;
+    scheduleCheck();
   }
 
   function gotoChapter(chapter, element, anchor) {
@@ -702,12 +758,18 @@ const String _skeletonTemplate = r'''
 
   var scrollTimer = null;
   viewport.addEventListener('scroll', function () {
+    // User activity re-arms the chained prefetch budget.
+    state.chainBudget = CHAIN_BUDGET;
+    var st = viewport.scrollTop;
+    if (st > lastScrollTop + 1) scrollDir = 1;
+    else if (st < lastScrollTop - 1) scrollDir = -1;
+    lastScrollTop = st;
     if (scrollTimer) return;
     scrollTimer = setTimeout(function () {
       scrollTimer = null;
       recomputeFocus();
       if (state.mode === 'page') snapAssist();
-      pruneChapters();
+      checkEdges();
       postPosition(false);
     }, 120);
   }, { passive: true });
@@ -721,6 +783,8 @@ const String _skeletonTemplate = r'''
         if (el) scrollElementIntoView(el);
         snapAssist();
       }
+      state.chainBudget = CHAIN_BUDGET;
+      scheduleCheck();   // re-measures neighbour spacers, compensating deltas
       postPosition(true);
     }, 250);
   });
@@ -729,33 +793,28 @@ const String _skeletonTemplate = r'''
   // Boot
   // -------------------------------------------------------------------------
 
-  setTheme(window.__READER_THEME__ || {});
   document.body.className = state.mode === 'page' ? 'mode-page' : '';
   if (cfg.fontSize) setFontSize(cfg.fontSize);
 
-  fetch('/get_chapter/' + state.chapter)
-    .then(function (res) { return res.text(); })
-    .then(function (html) {
-      if (!html || !html.trim()) {
-        report('error', JSON.stringify({ message: 'empty first chapter' }));
-        return;
-      }
-      appendChapter(state.chapter, html);
-      if (cfg.startElement) {
-        var el = elementByIndex(state.chapter, cfg.startElement);
-        if (el) scrollElementIntoView(el);
-      } else if (state.mode === 'page') {
-        viewport.scrollLeft = 0;
-      }
-      recomputeFocus();
-      postPosition(true);
-      report('ready', positionPayload());
-    })
-    .catch(function (err) {
-      report('error', JSON.stringify({ message: String(err) }));
-    });
+  loadChapter(state.chapter).then(function (wrapper) {
+    if (!wrapper) {
+      report('error', JSON.stringify({ message: 'empty first chapter' }));
+      return;
+    }
+    if (cfg.startElement) {
+      var el = elementByIndex(state.chapter, cfg.startElement);
+      if (el) scrollElementIntoView(el);
+    } else if (state.mode === 'page') {
+      viewport.scrollLeft = 0;
+    }
+    recomputeFocus();
+    checkEdges();
+    postPosition(true);
+    report('ready', positionPayload());
+  });
 })();
   </script>
 </body>
 </html>
 ''';
+

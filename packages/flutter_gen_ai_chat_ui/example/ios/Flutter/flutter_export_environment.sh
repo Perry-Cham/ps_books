@@ -1,8 +1,8 @@
 #!/bin/sh
 # This is a generated file; do not edit or check into version control.
-export "FLUTTER_ROOT=/opt/flutter"
-export "FLUTTER_APPLICATION_PATH=/home/perry/windows/Users/Perry/Pictures/Websites/ps_books/packages/flutter_gen_ai_chat_ui/example"
-export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=/home/perry/windows/Users/Perry/Pictures/Websites/ps_books/packages/flutter_gen_ai_chat_ui/example/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+export "FLUTTER_ROOT=/home/perry/.cache/flutter_sdk"
+export "FLUTTER_APPLICATION_PATH=/home/perry/Downloads/websites/ps_books/packages/flutter_gen_ai_chat_ui/example"
+export "FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=/home/perry/Downloads/websites/ps_books/packages/flutter_gen_ai_chat_ui/example/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
 export "COCOAPODS_PARALLEL_CODE_SIGN=true"
 export "FLUTTER_TARGET=lib/main.dart"
 export "FLUTTER_BUILD_DIR=build"

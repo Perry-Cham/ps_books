@@ -1,0 +1,41 @@
+name: desktop_webview_window
+description: Show a webview window on your flutter desktop application.
+resolution: workspace
+
+# Vendored copy of desktop_webview_window 0.3.0.
+#
+# The Linux plugin declaration is intentionally removed: this plugin links
+# against WebKitGTK, which cannot coexist in the same process with the WPE
+# WebKit used by flutter_inappwebview_linux (the two WebKit libraries share
+# the same symbol/GType names, so loading both crashes the app with
+# GLib-GObject-CRITICAL errors such as "object class 'WebKitWebView' has no
+# property named 'display'").
+#
+# Google OAuth on Linux uses the system-browser flow (useWebview: false),
+# which does not need this plugin. Windows and macOS keep the plugin.
+publish_to: none
+
+version: 0.3.0
+homepage: https://github.com/MixinNetwork/flutter-plugins/tree/main/packages/desktop_webview_window
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=2.5.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path: ^1.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      macos:
+        pluginClass: DesktopWebviewWindowPlugin
+      windows:
+        pluginClass: DesktopWebviewWindowPlugin

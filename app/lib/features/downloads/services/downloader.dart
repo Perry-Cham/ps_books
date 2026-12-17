@@ -3,55 +3,72 @@ import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:flutter_download_manager/flutter_download_manager.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:ps_books/features/library/services/bookToDb.dart';
+import 'package:ps_books/features/downloads/services/download_history.dart';
+import 'package:ps_books/features/downloads/services/series_registry.dart';
 import 'package:ps_books/features/library/services/book_processor.dart';
-import 'package:ps_books/features/downloads/models/comic_book_model.dart';
-import 'package:ps_books/features/downloads/models/downloader_models.dart';
-import 'package:ps_books/features/downloads/services/libgen/exported.dart' as libgen_mod;
-import 'package:ps_books/features/downloads/services/standardEbooks/exported.dart' as steb_mod;
-import 'package:ps_books/features/downloads/services/manga/exported.dart' as manga_mod;
-import 'package:ps_books/features/downloads/services/gutenberg/exported.dart' as gutenberg_mod;
+import 'package:ps_books/core/models/book_data.dart';
+import 'package:ps_books/features/library/services/bookToDb.dart';
+
+/// The app-wide download manager. `connections: 4` enables the multi-part
+/// downloader whose byte-range metadata the failed-download history crawls.
+final downloadManager = DownloadManager(maxConcurrentTasks: 3, connections: 4);
 
 final _db = BookToDb();
 
-final downloadManager = DownloadManager(maxConcurrentTasks: 3);
+/// The one and only failed-download catalog used by the Discover page.
+final DownloadHistoryStore downloadHistoryStore = DownloadHistoryStore();
 
-enum DownloadProvider { libgen, steb, manga, gutenberg }
+/// Where a download that belongs to a series/catalogue should be filed once
+/// it completes. Passed alongside [startDownload] and consumed by
+/// [processDownloadedBook].
+class SeriesDownloadContext {
+  /// The Series row the book is grouped under — the series name, the comic
+  /// series title, the manga title, or the catalogue entry title.
+  final String seriesTitle;
 
-SeriesCapable _getProviderWithMode(String provider, {bool series = false}) {
-  switch (provider) {
-    case 'libgen':
-      return libgen_mod.Libgen(
-        mode: series ? libgen_mod.SearchMode.series : libgen_mod.SearchMode.files,
-      );
-    case 'steb':
-      return steb_mod.StandardEbooks(
-        mode: series ? steb_mod.StebSearchMode.collections : steb_mod.StebSearchMode.normal,
-      );
-    case 'manga':
-      return manga_mod.MangaDownloader();
-    case 'gutenberg':
-      return gutenberg_mod.Gutenberg(
-        mode: series ? gutenberg_mod.GutenbergSearchMode.series : gutenberg_mod.GutenbergSearchMode.normal,
-      );
-    default:
-      return libgen_mod.Libgen();
+  /// Cover shown on the series card in the library.
+  final String? coverUrl;
+
+  /// What this volume/issue/chapter/book is called inside the series.
+  final String volumeLabel;
+
+  const SeriesDownloadContext({
+    required this.seriesTitle,
+    this.coverUrl,
+    required this.volumeLabel,
+  });
+}
+
+/// Ask the download manager for a file name (content-disposition first, URL
+/// slug as fallback).
+Future<String> getFileName(String url) async {
+  final dio = Dio();
+  final response = await dio.head(url);
+
+  final contentDisposition = response.headers.value('content-disposition');
+
+  if (contentDisposition != null && contentDisposition.contains('filename=')) {
+    final regExp = RegExp(r'filename="?([^";]+)"?');
+    final match = regExp.firstMatch(contentDisposition);
+    if (match != null) {
+      return match.group(1)!;
+    }
   }
+
+  return url.split('/').last.split('?').first;
 }
 
-Future<List<SeriesModel>> SearchBooks(String query, String provider, {bool series = false}) async {
-  final svc = _getProviderWithMode(provider, series: series);
-  return svc.search(query: query);
-}
-
-Future<List<VolumeInfo>> GetVolumes(String provider, String volumeUrl, {bool series = false}) async {
-  final svc = _getProviderWithMode(provider, series: series);
-  return svc.getVolumes(volumeUrl: volumeUrl);
-}
-
-Future<void> processDownloadedBook(String savePath) async {
+/// Post-process a completed download: extract metadata + cover, insert the
+/// book into the library. When [seriesContext] is present (downloads from a
+/// series or a catalogue) the book is additionally filed under a Series row
+/// so the library shows one tidy "series book" instead of hundreds of loose
+/// entries.
+Future<int?> processDownloadedBook(
+  String savePath, {
+  SeriesDownloadContext? seriesContext,
+}) async {
   final file = File(savePath);
-  if (!(await file.exists())) return;
+  if (!(await file.exists())) return null;
 
   final filename = savePath.split('/').last;
   final supportDir = await getApplicationSupportDirectory();
@@ -59,6 +76,8 @@ Future<void> processDownloadedBook(String savePath) async {
   await coversDir.create(recursive: true);
 
   final String extension = filename.split('.').last.toLowerCase();
+  int? bookId;
+
   if ([
     'pdf',
     'epub',
@@ -77,8 +96,16 @@ Future<void> processDownloadedBook(String savePath) async {
       coversDir: coversDir,
     );
 
-    await _db.addBook(
-      name: bookData.title,
+    int? seriesId;
+    if (seriesContext != null) {
+      seriesId = await registerSeriesBook(
+        seriesTitle: seriesContext.seriesTitle,
+        coverUrl: seriesContext.coverUrl,
+      );
+    }
+
+    bookId = await _db.addBook(
+      name: seriesContext?.volumeLabel ?? bookData.title,
       author: bookData.author,
       extension: extension,
       path: savePath,
@@ -89,31 +116,28 @@ Future<void> processDownloadedBook(String savePath) async {
           ? 1
           : null,
       coverPath: bookData.coverPath,
+      series: seriesId,
+      isSeries: seriesId != null,
       dateAdded: DateTime.now(),
     );
   } else {
-    await _db.addBook(
-      name: filename.split('.')[0],
+    int? seriesId;
+    if (seriesContext != null) {
+      seriesId = await registerSeriesBook(
+        seriesTitle: seriesContext.seriesTitle,
+        coverUrl: seriesContext.coverUrl,
+      );
+    }
+
+    bookId = await _db.addBook(
+      name: seriesContext?.volumeLabel ?? filename.split('.')[0],
       extension: extension,
       path: savePath,
+      series: seriesId,
+      isSeries: seriesId != null,
       dateAdded: DateTime.now(),
     );
   }
-}
 
-Future<String> getFileName(String url) async {
-  final dio = Dio();
-  final response = await dio.head(url);
-
-  final contentDisposition = response.headers.value('content-disposition');
-
-  if (contentDisposition != null && contentDisposition.contains('filename=')) {
-    final regExp = RegExp(r'filename="?([^";]+)"?');
-    final match = regExp.firstMatch(contentDisposition);
-    if (match != null) {
-      return match.group(1)!;
-    }
-  }
-
-  return url.split('/').last.split('?').first;
+  return bookId;
 }

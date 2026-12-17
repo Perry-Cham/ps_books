@@ -199,7 +199,7 @@ class _BookReaderViewState extends State<BookReaderView> {
       ),
       initialSettings: InAppWebViewSettings(
         javaScriptEnabled: true,
-       useShouldOverrideUrlLoading: true,
+      // useShouldOverrideUrlLoading: false,
         supportZoom: false,
         disableContextMenu: true,
         transparentBackground: false,

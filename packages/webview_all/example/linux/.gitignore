@@ -1,5 +1,0 @@
-flutter/ephemeral
-*.o
-*.so
-*.a
-cmake-build-*/

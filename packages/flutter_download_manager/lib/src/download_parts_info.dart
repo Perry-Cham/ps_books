@@ -15,14 +15,17 @@ class DownloadPartInfo {
     this.downloadedBytes = 0,
   });
 
+  /// Total number of bytes in this part
+  int get length => endByte - startByte + 1;
+
   /// Get the current byte position to resume from
   int get currentBytePosition => startByte + downloadedBytes;
 
   /// Get remaining bytes for this part
-  int get remainingBytes => (endByte - startByte + 1) - downloadedBytes;
+  int get remainingBytes => length - downloadedBytes;
 
   /// Check if this part is complete
-  bool get isComplete => downloadedBytes >= (endByte - startByte + 1);
+  bool get isComplete => downloadedBytes >= length;
 
   Map<String, dynamic> toJson() => {
         'partIndex': partIndex,
@@ -47,6 +50,7 @@ class DownloadPartInfo {
 /// Manages the .download.parts file for pause/resume functionality
 class DownloadPartsFile {
   static const String extension = '.download.parts';
+  static const int formatVersion = 2;
 
   final String filePath;
   final String savePath;
@@ -73,11 +77,15 @@ class DownloadPartsFile {
     required int totalFileSize,
   }) {
     final parts = <DownloadPartInfo>[];
-    final chunkSize = totalFileSize ~/ totalConnections;
+    // Never create empty/negative ranges for files smaller than the
+    // requested connection count.
+    final actualConnections =
+        totalFileSize < totalConnections ? totalFileSize : totalConnections;
+    final chunkSize = totalFileSize ~/ actualConnections;
 
-    for (int i = 0; i < totalConnections; i++) {
+    for (int i = 0; i < actualConnections; i++) {
       final startByte = i * chunkSize;
-      final endByte = (i == totalConnections - 1)
+      final endByte = (i == actualConnections - 1)
           ? totalFileSize - 1 // Last chunk gets remainder
           : (i + 1) * chunkSize - 1;
 
@@ -91,7 +99,7 @@ class DownloadPartsFile {
     return DownloadPartsFile(
       filePath: filePath,
       savePath: savePath,
-      totalConnections: totalConnections,
+      totalConnections: actualConnections,
       totalFileSize: totalFileSize,
       parts: parts,
     );
@@ -101,6 +109,7 @@ class DownloadPartsFile {
   Future<void> save() async {
     final file = File(partsFilePath);
     final data = {
+      'version': formatVersion,
       'totalConnections': totalConnections,
       'totalFileSize': totalFileSize,
       'savePath': savePath,
@@ -122,6 +131,13 @@ class DownloadPartsFile {
     try {
       final content = await partsFile.readAsString();
       final data = jsonDecode(content) as Map<String, dynamic>;
+
+      // Parts metadata written by the old multi-part assembler cannot be
+      // trusted (it saved in-flight progress that was never committed to the
+      // output file). Start those downloads over instead of resuming them.
+      if (data['version'] != formatVersion) {
+        return null;
+      }
 
       final partsList = (data['parts'] as List)
           .map((p) => DownloadPartInfo.fromJson(p as Map<String, dynamic>))

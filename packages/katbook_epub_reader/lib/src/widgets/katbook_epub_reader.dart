@@ -177,6 +177,7 @@ class KatbookEpubReaderState extends State<KatbookEpubReader> {
     _currentLocale = widget.locale;
 
     widget.controller.addListener(_onControllerChanged);
+    widget.controller.chapterJumpFromWidget = jumpToParagraph;
 
     _itemPositionsListener.itemPositions.addListener(_onScrollPositionChanged);
 

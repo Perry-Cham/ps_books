@@ -12,7 +12,7 @@ import 'package:ps_books/core/notifications/notifications.dart';
 import 'package:ps_books/features/study/services/target_sync.dart' as target_sync;
 import './features/library/screens/home.dart';
 import './features/study/screens/study.dart';
-import 'package:ps_books/features/downloads/screens/download.dart';
+import 'package:ps_books/features/downloads/screens/download_page.dart';
 import 'package:ps_books/core/settings/settings.dart' as settings_route;
 import 'package:ps_books/features/library/screens/bookshelf.dart';
 import 'package:ps_books/core/auth/login.dart';
